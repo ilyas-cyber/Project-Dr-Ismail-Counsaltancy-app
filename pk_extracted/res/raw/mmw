@@ -1,0 +1,529 @@
+{
+  "NamesList": [
+    {
+      "name": "Government"
+    },
+    {
+      "name": "sex"
+    },
+    {
+      "name": "massage"
+    },
+    {
+      "name": "Army"
+    },
+    {
+      "name": "ISI"
+    },
+    {
+      "name": "Ministry"
+    },
+    {
+      "name": "Parco"
+    },
+    {
+      "name": "Jeeto"
+    },
+    {
+      "name": "Zong"
+    },
+    {
+      "name": "Telenor"
+    },
+    {
+      "name": "Jazz"
+    },
+    {
+      "name": "Ufone"
+    },
+    {
+      "name": "EasyPaisa"
+    },
+    {
+      "name": "Statelife"
+    },
+    {
+      "name": "Youtube"
+    },
+    {
+      "name": "Saudiarab"
+    },
+    {
+      "name": "Sabroso"
+    },
+    {
+      "name": "PSO"
+    },
+    {
+      "name": "Shell"
+    },
+    {
+      "name": "Company"
+    },
+    {
+      "name": "Faisal Movers"
+    },
+    {
+      "name": "Telenor"
+    },
+    {
+      "name": "Jazz"
+    },
+    {
+      "name": "Ufone"
+    },
+    {
+      "name": "Zong"
+    },
+    {
+      "name": "TikTok"
+    },
+    {
+      "name": "JazzCash"
+    },
+    {
+      "name": "Ministry"
+    },
+    {
+      "name": "Parco"
+    },
+    {
+      "name": "Jeeto"
+    },
+    {
+      "name": "Zong"
+    },
+    {
+      "name": "telenor"
+    },
+    {
+      "name": "statelife"
+    },
+    {
+      "name": "saudiarab"
+    },
+    {
+      "name": "Sabroso"
+    },
+    {
+      "name": "PSO"
+    },
+    {
+      "name": "Shell"
+    },
+    {
+      "name": "company"
+    },
+    {
+      "name": "faisal movers"
+    },
+    {
+      "name": "police"
+    },
+    {
+      "name": "BISP"
+    },
+    {
+      "name": "netflix"
+    },
+    {
+      "name": "Nadra"
+    },
+    {
+      "name": "Limited"
+    },
+    {
+      "name": "ltd"
+    },
+    {
+      "name": "amazon"
+    },
+    {
+      "name": "HBL"
+    },
+    {
+      "name": "airlift"
+    },
+    {
+      "name": "crypto"
+    },
+    {
+      "name": "careem"
+    },
+    {
+      "name": "pmln"
+    },
+    {
+      "name": "pti"
+    },
+    {
+      "name": "ppp"
+    },
+    {
+      "name": "Bigo"
+    },
+    {
+      "name": "coin seller"
+    },
+    {
+      "name": "crypto"
+    },
+    {
+      "name": "Binance"
+    },
+    {
+      "name": "Octa Fx"
+    },
+    {
+      "name": "Fx"
+    },
+    {
+      "name": "Gun"
+    },
+    {
+      "name": "Navy"
+    },
+    {
+      "name": "PUBG"
+    },
+    {
+      "name": "seller"
+    },
+    {
+      "name": "VISA"
+    },
+    {
+      "name": "Private limited compny"
+    },
+    {
+      "name": "Government employee"
+    },
+    {
+      "name": "Netflix"
+    },
+    {
+      "name": "Mastercard"
+    },
+    {
+      "name": "Soldier"
+    },
+    {
+      "name": "Captian"
+    },
+    {
+      "name": "Major"
+    },
+    {
+      "name": "General"
+    },
+    {
+      "name": "ubl omni plus"
+    },
+    {
+      "name": "bahria town"
+    },
+    {
+      "name": "careem"
+    },
+    {
+      "name": "NTN"
+    },
+    {
+      "name": "Trade"
+    },
+    {
+      "name": "Group"
+    },
+    {
+      "name": "advocate"
+    },
+    {
+      "name": "express"
+    },
+    {
+      "name": "PSO"
+    },
+    {
+      "name": "WHO"
+    },
+    {
+      "name": "samsung"
+    },
+    {
+      "name": "1Rs Game"
+    },
+    {
+      "name": "corporation"
+    },
+    {
+      "name": "jeeto pakistan"
+    },
+    {
+      "name": "Binance"
+    },
+    {
+      "name": "Prime minister"
+    },
+    {
+      "name": "chief minister"
+    },
+    {
+      "name": "ngo"
+    },
+    {
+      "name": "fund"
+    },
+    {
+      "name": "company"
+    },
+    {
+      "name": "inc."
+    },
+    {
+      "name": "Barwaqt"
+    },
+    {
+      "name": "UdharPaisa"
+    },
+    {
+      "name": "ZarooratCash"
+    },
+    {
+      "name": "SmartQarza"
+    },
+    {
+      "name": "PaisaYaar"
+    },
+    {
+      "name": "EasyLoan"
+    },
+    {
+      "name": "Barwakt"
+    },
+    {
+      "name": "Barwaqtz"
+    },
+    {
+      "name": "Bar waqt"
+    },
+    {
+      "name": "Barwakat"
+    },
+    {
+      "name": "Barwahqt"
+    },
+    {
+      "name": "Udhar Paisa"
+    },
+    {
+      "name": "Udhaar Peisa"
+    },
+    {
+      "name": "Udhaar"
+    },
+    {
+      "name": "Pesa"
+    },
+    {
+      "name": "Udhhaar"
+    },
+    {
+      "name": "Udhaarr"
+    },
+    {
+      "name": "Uddhaar"
+    },
+    {
+      "name": "paysa"
+    },
+    {
+      "name": "zarurat cash"
+    },
+    {
+      "name": "zarourat"
+    },
+    {
+      "name": "zaroorath zaruurat"
+    },
+    {
+      "name": "qarza qarzah karza karzah"
+    },
+    {
+      "name": "smrt smaart smmart"
+    },
+    {
+      "name": "Paisa Yaar"
+    },
+    {
+      "name": "paisa yar"
+    },
+    {
+      "name": "paisayaar"
+    },
+    {
+      "name": "paisa yaar"
+    },
+    {
+      "name": "paisayar"
+    },
+    {
+      "name": "paisa"
+    },
+    {
+      "name": "yaar"
+    },
+    {
+      "name": "paysayaar"
+    },
+    {
+      "name": "paysa yar"
+    },
+    {
+      "name": "paisa yaarr"
+    },
+    {
+      "name": "PaisaYar"
+    },
+    {
+      "name": "Paisa Yar"
+    },
+    {
+      "name": "Paisa Yarr"
+    },
+    {
+      "name": "PaisaYarr"
+    },
+    {
+      "name": "eze loan"
+    },
+    {
+      "name": "ezeloan"
+    },
+    {
+      "name": "easyloans"
+    },
+    {
+      "name": "easyloanz"
+    },
+    {
+      "name": "easy loans"
+    },
+    {
+      "name": "easy loanz"
+    },
+    {
+      "name": "ezy easey"
+    },
+    {
+      "name": "easey"
+    },
+    {
+      "name": "4sight"
+    },
+    {
+      "name": "SmartQarza"
+    },
+    {
+      "name": "smartqarza"
+    },
+    {
+      "name": "smart qarza"
+    },
+    {
+      "name": "Aitemaad"
+    },
+    {
+      "name": "aitemaad"
+    },
+    {
+      "name": "aitemad"
+    },
+    {
+      "name": "Walee"
+    },
+    {
+      "name": "Hakeem"
+    },
+    {
+      "name": "hakeem"
+    },
+    {
+      "name": "hakem"
+    },
+    {
+      "name": "Fori cash"
+    },
+    {
+      "name": "foricash"
+    },
+    {
+      "name": "barwaqt"
+    },
+    {
+      "name": "Barwaqt"
+    },
+    {
+      "name": "Fauri cash"
+    },
+    {
+      "name": "fauricash"
+    },
+    {
+      "name": "Smart Qarza"
+    },
+    {
+      "name": "Goldlion"
+    },
+    {
+      "name": "Gold lion"
+    },
+    {
+      "name": "goldlion"
+    },
+    {
+      "name": "gold lion"
+    },
+    {
+      "name": "4sfs"
+    },
+    {
+      "name": "Sarmaya"
+    },
+    {
+      "name": "sarmaya"
+    },
+    {
+      "name": "PK Loan"
+    },
+    {
+      "name": "pk loan"
+    },
+    {
+      "name": "pkloan"
+    },
+    {
+      "name": "Pkloan"
+    },
+    {
+      "name": "PKloan"
+    },
+    {
+      "name": "PK loan"
+    },
+    {
+      "name": "Easy Cash"
+    },
+    {
+      "name": "Seedcred"
+    },
+    {
+      "name": "Visioncred"
+    },
+    {
+      "name": "visioncred"
+    },
+    {
+      "name": "Vision cred"
+    }
+  ]
+}

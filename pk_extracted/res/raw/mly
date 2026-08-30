@@ -1,0 +1,248 @@
+{
+  "body": {
+    "allFaq": [
+      {
+        "englishAnswer": "An easy to use actual bank account, available for all network users to access from anywhere at anytime.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is an easypaisa mobile account?",
+        "id": "d26b357448a845679b321587706a53fb",
+        "sort": "2",
+        "urduAnswer": "حقیقی بینک اکاؤنٹ استعمال کرنے میں آسان، تمام نیٹ ورک صارفین کے لیے کسی بھی وقت کہیں سے بھی رسائی حاصل کرنے کے لیے دستیاب ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "ایزی پیسہ موبائل اکاؤنٹ کیا ہے؟"
+      },
+      {
+        "englishAnswer": "All mobile network users can easily create and use Easypaisa accounts by downloading the Easypaisa app on their phones.",
+        "englishImgUrl": "",
+        "englishQuestion": "Who can be an easypaisa Mobile Account subscriber?",
+        "id": "06e7758491d14393a8925ea607f167ef",
+        "sort": "3",
+        "urduAnswer": "تمام موبائل نیٹ ورک صارفین آسانی سے اپنے فون پر ایزی پیسہ ایپ ڈاؤن لوڈ کر کے ایزی پیسہ اکاؤنٹ بنا اور استعمال کر سکتے ہیں۔",
+        "urduImgUrl": "",
+        "urduQuestion": "ایزی پیسہ موبائل اکاؤنٹ کا سبسکرائبر کون ہو سکتا ہے؟"
+      },
+      {
+        "englishAnswer": "Opening an easypaisa mobile account is free of cost for all users.",
+        "englishImgUrl": "",
+        "englishQuestion": "Are there any charges for opening an easypaisa mobile account?",
+        "id": "e69e6adb4acb4e8fbc4f84375b3fe541",
+        "sort": "4",
+        "urduAnswer": "ایزی پیسہ کا موبائل اکاؤنٹ کھولنا تمام صارفین کے لیے مفت ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "کیا ایزی پیسہ موبائل اکاؤنٹ کھولنے کے لیے کوئی چارجز ہیں؟"
+      },
+      {
+        "englishAnswer": "In order to create an easypaisa account, users need to have an active mobile number and CNIC.",
+        "englishImgUrl": "",
+        "englishQuestion": "What are the requirements for opening an easypaisa mobile account?",
+        "id": "02196612d78242a08ab3cdcf4d5cf0d2",
+        "sort": "6",
+        "urduAnswer": "اکاؤنٹ بنانے کے لیے، آپ کو ایک فعال موبائل نمبر اور اپنا شناختی کارڈ درکار ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "ایزی پیسہ موبائل اکاؤنٹ کھولنے کے لیے کیا تقاضے ہیں؟"
+      },
+      {
+        "englishAnswer": "Telenor users can create an Easypaisa mobile account by following these steps:\n•\tDownload the Easypaisa app from the Play Store or iOS App Store.\n•\t Open the app and enter your mobile number, then click ‘Next’.\n•\tEnter your CNIC number and Date of Issuance, then click ‘Register’.\n•\tWait for the OTP to be auto-fetched.\n•\tCreate a 5-digit PIN, and you're ready to log in!\n",
+        "englishImgUrl": "",
+        "englishQuestion": "I am a Telenor user. How can i create an easypaisa mobile account?",
+        "id": "46a10ca332584b8c95310eec3cfc4989",
+        "sort": "7",
+        "urduAnswer": "ٹیلی نار کے صارفین ان اقدامات پر عمل کر کے ایزی پیسہ موبائل اکاؤنٹ بنا سکتے ہیں:\n•\t پلے اسٹور یا iOS ایپ اسٹورسے ایزی پیسہ ایپ ڈاؤن لوڈ کریں\n•\t ایپ کھولیں اور اپنا موبائل نمبر درج کریں، پھر 'اگلا' پر کلک کریں۔\n•\tاپنا  شناختی کارڈ نمبر اور جاری کرنے کی تاریخ درج کریں، پھر 'رجسٹر' پر کلک کریں۔\n•\t او ٹی پی کے خود بخود حاصل ہونے کا انتظار کریں۔\n•\t5 ہندسوں کا پن بنائیں، اور آپ لاگ ان کرنے کے لیے تیار ہیں!\n",
+        "urduImgUrl": "",
+        "urduQuestion": "میں ٹیلی نار کا صارف ہوں۔ میں ایزی پیسہ موبائل اکاؤنٹ کیسے بنا سکتا ہوں؟"
+      },
+      {
+        "englishAnswer": "•\tDownload the easypaisa application from Play Store (Android) or the iOs App Store (IPhone).\n•\tOpen the easypaisa application on your smartphone.\n•\tEnter your mobile number and click ‘Next’.\n•\tEnter your CNIC number and Date of Issuance as shown in the application and click ‘Register.\n•\tWait while the OTP is auto-fetched.\n•\tCreate your 5-digit pin and you are ready to Login to your easypaisa mobile account.\n•\tYou will login to the application with one debit and one credit limit.\n•\tYou will login to the application. To get full account privileges, you will have to provide the answer to the secret question.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "I am a non-Telenor user. How can i create an easypaisa mobile account?",
+        "id": "00416e61102743759ae7d12c3cdf7b9a",
+        "sort": "8",
+        "urduAnswer": "•\tPlay Store یا iOS App Store سے ایزی پیسہ ایپ ڈاؤن لوڈ کریں۔\n•\tایپ کھولیں اور اپنا موبائل نمبر درج کریں، پھر 'اگلا' پر کلک کریں۔\n•\t اپنا CNIC نمبر اور جاری کرنے کی تاریخ درج کریں، پھر 'رجسٹر' پر کلک کریں۔\n•\t OTP کے خود بخود حاصل ہونے کا انتظار کریں۔\n•\tلاگ ان کرنے کے لیے 5 ہندسوں کا پن بنائیں۔\n•\tآپ کے پاس ابتدائی طور پر ایک ڈیبٹ اور ایک کریڈٹ کی حد ہوگی۔ اکاؤنٹ کے مکمل مراعات کے لیے، فراہم کردہ خفیہ سوال کا جواب دیں۔\n",
+        "urduImgUrl": "",
+        "urduQuestion": "میں ایک غیر ٹیلی نار صارف ہوں۔ میں ایزی پیسہ موبائل اکاؤنٹ کیسے بنا سکتا ہوں؟"
+      },
+      {
+        "englishAnswer": "A CNIC can only be used once to create an Easypaisa mobile account; it cannot be used again.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i open more than one easypaisa mobile accounts?",
+        "id": "8ed1dedfa43540798b36b2fafb76223c",
+        "sort": "10",
+        "urduAnswer": " موبائل اکاؤنٹ بنانے کے لیے CNIC صرف ایک بار استعمال کیا جا سکتا ہے۔ یہ دوبارہ استعمال نہیں کیا جا سکتا.",
+        "urduImgUrl": "",
+        "urduQuestion": "کیا میں ایک سے زیادہ ایزی پیسہ موبائل اکاؤنٹس کھول سکتا ہوں؟"
+      },
+      {
+        "englishAnswer": "The Easypaisa mobile account is a microfinance bank account that requires customer identity verification, making a valid CNIC necessary for account creation.",
+        "englishImgUrl": "",
+        "englishQuestion": "Why do i need a CNIC to create an easypaisa mobile account?",
+        "id": "e159c3ac0a8d493bad36a9688f6fcedb",
+        "sort": "11",
+        "urduAnswer": "ایزی پیسہ موبائل اکاؤنٹ ایک مائیکرو فنانس بینک اکاؤنٹ ہے جس کے لیے صارف کی شناخت کی تصدیق کی ضرورت ہوتی ہے، اکاؤنٹ بنانے کے لیے ایک درست CNIC ضروری ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": " ایزی پیسہ موبائل اکاؤنٹ بنانے کے لیے مجھے CNIC کی ضرورت کیوں ہے؟"
+      },
+      {
+        "englishAnswer": "Users must provide a valid CNIC to open an account.",
+        "englishImgUrl": "",
+        "englishQuestion": "I do not remember my CNIC credentials. Can i still create an easypaisa account?",
+        "id": "2f34d1eb25eb4b68b34fac037020093f",
+        "sort": "12",
+        "urduAnswer": "اکاؤنٹ کھولنے کے لیے صارفین کو ایک درست CNIC فراہم کرنا ہوگا۔",
+        "urduImgUrl": "",
+        "urduQuestion": "مجھے اپنے CNIC کی اسناد یاد نہیں ہیں۔ کیا میں اب بھی ایزی پیسہ اکاؤنٹ بنا سکتا ہوں؟"
+      },
+      {
+        "englishAnswer": "An active CNIC is required to create an Easypaisa account.",
+        "englishImgUrl": "",
+        "englishQuestion": "My CNIC has expired. Can i create an easypaisa mobile account?",
+        "id": "89eebd13e3644709995e679b69ec2944",
+        "sort": "13",
+        "urduAnswer": "ایزی پیسہ اکاؤنٹ بنانے کے لیے ایک فعال CNIC کی ضرورت ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "میرے CNIC کی میعاد ختم ہو گئی ہے۔ کیا میں ایزی پیسہ موبائل اکاؤنٹ بنا سکتا ہوں؟"
+      },
+      {
+        "englishAnswer": "To change the linked CNIC, call the Easypaisa helpline: Telenor users dial 3737, non-Telenor users call 042-111-003-737.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i change the CNIC number linked to my mobile account?",
+        "id": "3392e7bc9c5f47178b2c97d26f070378",
+        "sort": "14",
+        "urduAnswer": "لنک کردہ CNIC کو تبدیل کرنے کے لیے ایزی پیسہ ہیلپ لائن پر کال کریں: ٹیلی نار کے صارفین 3737 ڈائل کریں، غیر ٹیلی نار صارفین 042-111-003-737 پر کال کریں۔",
+        "urduImgUrl": "",
+        "urduQuestion": "کیا میں اپنے موبائل اکاؤنٹ سے منسلک CNIC نمبر تبدیل کر سکتا ہوں؟"
+      },
+      {
+        "englishAnswer": "If an account exists for the provided CNIC, call the Easypaisa helpline for verification and migration. Telenor users can call 3737, while non-Telenor users should call 042-111-003-737.",
+        "englishImgUrl": "",
+        "englishQuestion": "What if an account already exists on my CNIC?",
+        "id": "11163b3996fe4c769753045436bd40c6",
+        "sort": "15",
+        "urduAnswer": "اگر فراہم کردہ CNIC کے لیے کوئی اکاؤنٹ موجود ہے تو تصدیق اور منتقلی کے لیےایزی پیسہ ہیلپ لائن پر کال کریں۔ ٹیلی نار کے صارفین 3737 پر کال کر سکتے ہیں، جبکہ غیر ٹیلی نار صارفین 042-111-003-737 پر کال کریں۔",
+        "urduImgUrl": "",
+        "urduQuestion": "اگر میرے CNIC پر ایک اکاؤنٹ پہلے سے موجود ہے تو کیا ہوگا؟"
+      },
+      {
+        "englishAnswer": "If an account exists for the provided mobile number but not the CNIC, call the Easypaisa helpline for verification and account migration. Telenor users can call 3737; non-Telenor users should call 042-111-003-737.",
+        "englishImgUrl": "",
+        "englishQuestion": "What if an account already exists on my mobile number?",
+        "id": "24a2808e5d774cc4899c30219637e7a7",
+        "sort": "16",
+        "urduAnswer": "اگر فراہم کردہ موبائل نمبر کے لیے اکاؤنٹ موجود ہے لیکن CNIC کے لیے نہیں، تو تصدیق اور اکاؤنٹ کی منتقلی کے لیےایزی پیسہ ہیلپ لائن پر کال کریں۔ ٹیلی نار کے صارفین 3737 پر کال کر سکتے ہیں۔ غیر ٹیلی نار صارفین 042-111-003-737 پر کال کریں۔",
+        "urduImgUrl": "",
+        "urduQuestion": "اگر میرے موبائل نمبر پر ایک اکاؤنٹ پہلے سے موجود ہے تو کیا ہوگا؟"
+      },
+      {
+        "englishAnswer": "Users need to have access to the registered mobile number to be able to register and login to their easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "I do not have access to my registered mobile number. What do i do?",
+        "id": "938f368d655a43838ad8ca4d028d0217",
+        "sort": "18",
+        "urduAnswer": "صارفین کو اپنے ایزی پیسہ اکاؤنٹ میں رجسٹر اور لاگ ان کرنے کے لیے اپنے رجسٹرڈ موبائل نمبر تک رسائی حاصل ہونی چاہیے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "مجھے اپنے رجسٹرڈ موبائل نمبر تک رسائی نہیں ہے۔ میں کیا کروں؟"
+      },
+      {
+        "englishAnswer": "Your easypaisa mobile account number is the same as your mobile number.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my easypaisa mobile account number?",
+        "id": "67e4e1db50f949ceb2753158e84cf7cf",
+        "sort": "19",
+        "urduAnswer": "آپ کا ایزی پیسہ موبائل اکاؤنٹ نمبر آپ کا موبائل نمبر ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "میرا ایزی پیسہ موبائل اکاؤنٹ نمبر کیا ہے؟"
+      },
+      {
+        "englishAnswer": "To reactivate your account, reset your PIN by dialing *786*8*1# from your mobile number. Enter your 13-digit CNIC for verification, then set a new 5-digit PIN and confirm it.",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i reactivate an account after it is blocked after attempting the wrong pin?",
+        "id": "699e7b29e153442fac78072eb5032122",
+        "sort": "26",
+        "urduAnswer": "اپنے اکاؤنٹ کو دوبارہ فعال کرنے کے لیے، اپنے موبائل نمبر سے *786*8*1# ڈائل کرکے اپنا پن دوبارہ ترتیب دیں۔ تصدیق کے لیے اپنا 13 ہندسوں کا CNIC درج کریں، پھر 5 ہندسوں کا نیا پن سیٹ کریں اور اس کی تصدیق کریں۔",
+        "urduImgUrl": "",
+        "urduQuestion": " غلط پن کی کوشش کرنے کے بعد بلاک ہونے کے بعد میں اکاؤنٹ کو کیسے دوبارہ فعال کر سکتا ہوں؟"
+      },
+      {
+        "englishAnswer": "If an account exists but the user has no PIN, open the app after downloading it. Enter your mobile number and CNIC, then complete the OTP verification. This will take you to the PIN creation page, where you can set a new PIN and log in to your Easypaisa account.",
+        "englishImgUrl": "",
+        "englishQuestion": "What do i do if my easypaisa mobile account is already made but i do not have the pin?",
+        "id": "9db07051c34444e2a5ece8b10cf95dfb",
+        "sort": "27",
+        "urduAnswer": "اگر کوئی اکاؤنٹ موجود ہے لیکن صارف کے پاس کوئی پن نہیں ہے تو اسے ڈاؤن لوڈ کرنے کے بعد ایپ کھولیں۔ اپنا موبائل نمبر اور CNIC درج کریں، پھر OTP کی تصدیق مکمل کریں۔ یہ آپ کو PIN بنانے کے صفحہ پر لے جائے گا، جہاں آپ ایک نیا PIN سیٹ کر سکتے ہیں اور اپنے ایزی پیسہ اکاؤنٹ میں لاگ ان کر سکتے ہیں۔",
+        "urduImgUrl": "",
+        "urduQuestion": "اگر میرا ایزی پیسہ موبائل اکاؤنٹ پہلے سے ہی بنا ہوا ہے لیکن میرے پاس پن نہیں ہے تو میں کیا کروں؟"
+      },
+      {
+        "englishAnswer": "Mobile Accounts offer the same security as ATM cards, featuring a 5-digit secret PIN for each transaction. All transactions through the Easypaisa app are encrypted with the latest security techniques.",
+        "englishImgUrl": "",
+        "englishQuestion": "How secure is my account?",
+        "id": "e72ea01f09a44fdebe9637c68a0c5417",
+        "sort": "28",
+        "urduAnswer": "موبائل اکاؤنٹس اے ٹی ایم کارڈز جیسی سیکیورٹی پیش کرتے ہیں، جس میں ہر ٹرانزیکشن کے لیے 5 ہندسوں کا خفیہ پن ہوتا ہے۔ ایزی پیسہ ایپ کے ذریعے ہونے والے تمام لین دین کو جدید ترین حفاظتی تکنیکوں کے ساتھ انکرپٹ کیا گیا ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "میرا اکاؤنٹ کتنا محفوظ ہے؟"
+      },
+      {
+        "englishAnswer": "Easypaisa uses two-factor security: your phone and PIN. If your phone is stolen, the app will prompt for your PIN on every login. Keep your PIN safe.",
+        "englishImgUrl": "",
+        "englishQuestion": "Is my easypaisa account safe in case my mobile phone is stolen?",
+        "id": "beb91693e4d74bc49847e23fed04d371",
+        "sort": "29",
+        "urduAnswer": "ایزی پیسہ دو فیکٹر سیکیورٹی استعمال کرتا ہے: آپ کا فون اور پن۔ اگر آپ کا فون چوری ہو جاتا ہے، تو ایپ ہر لاگ ان پر آپ کے PIN کا اشارہ کرے گی۔ اپنا PIN محفوظ رکھیں۔",
+        "urduImgUrl": "",
+        "urduQuestion": "کیا میرا موبائل فون چوری ہونے کی صورت میں میرا ایزی پیسہ اکاؤنٹ محفوظ ہے؟"
+      },
+      {
+        "englishAnswer": "To log in to your Easypaisa account open the Easypaisa app on your mobile.\n•\tYou will receive an OTP (One-Time Password), which will be auto-fetched.\n•\tOnce the OTP is verified, you'll be directed to the PIN screen.\n•\tEnter your PIN to access your Easypaisa account.",
+        "englishImgUrl": "",
+        "englishQuestion": "How do i log in to my easypaisa mobile account?",
+        "id": "4f8a89fca426424ba84b94d7e7d38ded",
+        "sort": "31",
+        "urduAnswer": " اپنے ایزی پیسہ اکاؤنٹ میں لاگ ان کرنے کے لیے اپنے موبائل پر ایزی پیسہ ایپ کھولیں\n•\tاپنا موبائل نمبر درج کریں۔\n•\tآپ کو ایک OTP (ون ٹائم پاس ورڈ) ملے گا، جو خود بخود حاصل کیا جائے گا۔\n•\t OTP کی تصدیق ہونے کے بعد، آپ کو PIN اسکرین پر بھیج دیا جائے گا۔ \n•\t اپنے ایزی پیسہ اکاؤنٹ تک رسائی کے لیے اپنا PIN درج کریں۔\n",
+        "urduImgUrl": "",
+        "urduQuestion": "میں اپنے ایزی پیسہ موبائل اکاؤنٹ میں کیسے لاگ ان کروں؟"
+      },
+      {
+        "englishAnswer": "You can access your Easypaisa mobile account on any phone with the Easypaisa app by entering your correct credentials. However, you cannot log in to the same account on two different phones at the same time.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i use my easypaisa mobile account on a different mobile?",
+        "id": "fd6323c9a7d44f5e88501767b11e7714",
+        "sort": "32",
+        "urduAnswer": "آپ اپنی درست اسناد درج کر کے ایزی پیسہ ایپ کے ذریعے کسی بھی فون پر اپنے ایزی پیسہ موبائل اکاؤنٹ تک رسائی حاصل کر سکتے ہیں۔ تاہم، آپ ایک ہی وقت میں دو مختلف فونز پر ایک ہی اکاؤنٹ میں لاگ ان نہیں ہو سکتے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "کیا میں اپنا ایزی پیسہ موبائل اکاؤنٹ کسی دوسرے موبائل پر استعمال کر سکتا ہوں؟"
+      },
+      {
+        "englishAnswer": "If there is no activity on your Easypaisa account for 90 days, it will be marked as dormant. This is done to protect your account from potential fraudulent activities.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is a dormant account?",
+        "id": "d753f087f2ef45c88765c55e9b74879c",
+        "sort": "33",
+        "urduAnswer": "اگر آپ کے ایزی پیسہ اکاؤنٹ پر 90 دنوں تک کوئی سرگرمی نہیں ہوتی ہے، تو اسے غیر فعال کے طور پر نشان زد کر دیا جائے گا۔ یہ آپ کے اکاؤنٹ کو ممکنہ دھوکہ دہی کی سرگرمیوں سے بچانے کے لیے کیا جاتا ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "غیر فعال اکاؤنٹ کیا ہے؟"
+      },
+      {
+        "englishAnswer": "Your account is dormant because it has had no activity for the last 90 days.",
+        "englishImgUrl": "",
+        "englishQuestion": "Why is my easypaisa mobile account dormant?",
+        "id": "140c1e75a21345819a3d32e3ed7e9eb2",
+        "sort": "34",
+        "urduAnswer": "آپ کا اکاؤنٹ غیر فعال ہے کیونکہ پچھلے 90 دنوں سے کوئی سرگرمی نہیں ہوئی ہے۔",
+        "urduImgUrl": "",
+        "urduQuestion": "میرا ایزی پیسہ موبائل اکاؤنٹ غیر فعال کیوں ہے؟"
+      },
+      {
+        "englishAnswer": "To reactivate your dormant Easypaisa account, simply deposit money into your account. This will convert your account status from dormant to active.",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i convert my account status from dormant to active?",
+        "id": "fb30f3cd97d440a3b9cc6628e6c54bd2",
+        "sort": "35",
+        "urduAnswer": "اپنے غیر فعال ایزی پیسہ اکاؤنٹ کو دوبارہ فعال کرنے کے لیے، بس اپنے اکاؤنٹ میں رقم جمع کروائیں۔ یہ آپ کے اکاؤنٹ کی حیثیت کو غیر فعال سے فعال میں تبدیل کر دے گا۔",
+        "urduImgUrl": "",
+        "urduQuestion": "میں اپنے اکاؤنٹ کی حیثیت کو غیر فعال سے فعال میں کیسے تبدیل کر سکتا ہوں؟"
+      }
+    ],
+    "msgCd": "CMM00000",
+    "msgInfo": ""
+  }
+}

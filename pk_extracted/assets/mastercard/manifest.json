@@ -1,0 +1,37 @@
+{
+  "MANIFEST": {
+    "readerProfile": [
+      "94444240c207b52b717e120186d563bb92f6e256"
+    ],
+    "readerData": [
+      "a5854f884ddc846ba2cb0b32633f098f8f0f02ef"
+    ],
+    "readerInit": [
+      "ef132bcebcb94cdfdf311b4acaf60b5e56bd9a4e"
+    ],
+    "v3DataDictionary": [
+      "06300bdd06ff5f85923909fab64567b9954ffffe"
+    ],
+    "terminalDictionary": [
+      "5c725d8750547ae302fcc772ce7c6d936b42e455"
+    ],
+    "referenceTags": [
+      "18f79afd2a121b9d615c352118bc94e72099d98c"
+    ],
+    "capKeys": [
+      "9714339a42c9fc06d906bf9890daed03d134055b"
+    ],
+    "certificateRevocationList": [
+      "119b401d04b932106912dbb78dbcd5bfdb224818"
+    ],
+    "defaultTerminalData": [
+      "2579b906c28c3f3c87e0aeb2bafe35b27c1a8096"
+    ],
+    "exceptionFile": [
+      "7508bd3602125a338f7e5abb78ce25787c27fe88"
+    ],
+    "additionalInfo": [
+      "4528a96fb175e130d6bf8890a109a3d29c69f2ff"
+    ]
+  }
+}

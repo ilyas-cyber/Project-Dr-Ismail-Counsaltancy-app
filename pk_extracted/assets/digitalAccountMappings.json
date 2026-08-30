@@ -1,0 +1,533 @@
+{
+  "body": {
+    "professions": [
+      {
+        "nameEng": "Accountant",
+        "nameUrdu": "محاسب",
+        "reportValue": "ACCOUNTS",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Job card",
+            "nameUrdu": "جاب کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Actor",
+        "nameUrdu": "اداکار",
+        "reportValue": "ACTOR",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Contract letter",
+            "nameUrdu": "ٹھیکہ خط"
+          },
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          }
+        ]
+      },
+      {
+        "nameEng": "Advertising",
+        "nameUrdu": "تشہیر",
+        "reportValue": "ADVERTISING",
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": "business_letter_head",
+        "proofOfProfession": [
+          {
+            "nameEng": "Written Request on business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          },
+          {
+            "nameEng": "Contract letter",
+            "nameUrdu": "ٹھیکہ خط"
+          }
+        ]
+      },
+      {
+        "nameEng": "Aviation",
+        "nameUrdu": "ہوائیات",
+        "reportValue": "AIRLINE",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Contract letter",
+            "nameUrdu": "ٹھیکہ خط"
+          },
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          }
+        ]
+      },
+      {
+        "nameEng": "Architect",
+        "nameUrdu": "عمارت نگار",
+        "reportValue": "ARCHITECT",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Contract letter",
+            "nameUrdu": "ٹھیکہ خط"
+          },
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Banker",
+        "nameUrdu": "بینکر",
+        "reportValue": "BANKING",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Job card",
+            "nameUrdu": "جاب کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Business",
+        "nameUrdu": "کاروبار",
+        "reportValue": "BUSINESS",
+        "voiceOver": "upload_doc_voice_2",
+        "sampleDoc": "business_letter_head",
+        "proofOfProfession": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Diplomat",
+        "nameUrdu": "ڈپلومیٹ",
+        "reportValue": "DIPLOMAT",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Job card",
+            "nameUrdu": "جاب کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Doctor",
+        "nameUrdu": "ڈاکٹر",
+        "reportValue": "DOCTOR",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Contract letter",
+            "nameUrdu": "ٹھیکہ خط"
+          },
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Engineer",
+        "nameUrdu": "انجینیئر",
+        "reportValue": "ENGINEER",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Job card",
+            "nameUrdu": "جاب کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Franchisee",
+        "nameUrdu": "فرانچائزی",
+        "reportValue": "FRANCHISE",
+        "voiceOver": "upload_doc_voice_2",
+        "sampleDoc": "business_letter_head",
+        "proofOfProfession": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "FreeLancer",
+        "nameUrdu": "فری لانسر",
+        "reportValue": "FREELANCE",
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": null,
+        "proofOfProfession": [
+          {
+            "nameEng": "Contract letter",
+            "nameUrdu": "ٹھیکہ خط"
+          },
+          {
+            "nameEng": "Payment Receipts",
+            "nameUrdu": "ادائیگی کی رسیدیں"
+          }
+        ]
+      },
+      {
+        "nameEng": "GOVT Employee",
+        "nameUrdu": "حکومتی ملازم",
+        "reportValue": "GOVT.EMPLOYEE",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Job card",
+            "nameUrdu": "جاب کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Housewife",
+        "nameUrdu": "گھریلو عورت",
+        "reportValue": "HOUSEWIFE",
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": null,
+        "proofOfProfession": [
+          {
+            "nameEng": "Spouse Income prove",
+            "nameUrdu": "خاوند کی آمدنی کا ثبوت"
+          }
+        ]
+      },
+      {
+        "nameEng": "IT professional",
+        "nameUrdu": "آئی ٹی پیشہ ور",
+        "reportValue": "I.T Professional",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Job card",
+            "nameUrdu": "جاب کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Landlord",
+        "nameUrdu": "لینڈ لارڈ",
+        "reportValue": "LANDLORD",
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": "land_document",
+        "proofOfProfession": [
+          {
+            "nameEng": "Land Legal Documents",
+            "nameUrdu": "زمین کے قانونی دستاویزات"
+          }
+        ]
+      },
+      {
+        "nameEng": "Lawyer",
+        "nameUrdu": "وکیل",
+        "reportValue": "LAWYER",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          },
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Lawyer Identity Card ",
+            "nameUrdu": "وکیل کا شناختی کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Merchant",
+        "nameUrdu": "مرچنٹ",
+        "reportValue": "MERCHANT",
+        "voiceOver": "upload_doc_voice_2",
+        "sampleDoc": "business_letter_head",
+        "proofOfProfession": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Military",
+        "nameUrdu": "فوجی",
+        "reportValue": "MILITARY",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Job card",
+            "nameUrdu": "جاب کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Politician",
+        "nameUrdu": "سیاست دان",
+        "reportValue": "POLITICIAN",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Contract letter",
+            "nameUrdu": "ٹھیکہ خط"
+          },
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          }
+        ]
+      },
+      {
+        "nameEng": "Professor",
+        "nameUrdu": "پروفیسر",
+        "reportValue": "PROFESSOR",
+        "voiceOver": "upload_doc_voice_3",
+        "sampleDoc": "salary_slip",
+        "proofOfProfession": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          },
+          {
+            "nameEng": "Job card",
+            "nameUrdu": "جاب کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Retailer",
+        "nameUrdu": "ریٹیلر",
+        "reportValue": "RETAILER",
+        "voiceOver": "upload_doc_voice_2",
+        "sampleDoc": "business_letter_head",
+        "proofOfProfession": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Retired",
+        "nameUrdu": "ریٹائرڈ",
+        "reportValue": "RETIRED",
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": null,
+        "proofOfProfession": [
+          {
+            "nameEng": "Pension Card",
+            "nameUrdu": "پینشن کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Shop Keeper",
+        "nameUrdu": "شاپ کیپر",
+        "reportValue": "SHOPKEEPER",
+        "voiceOver": "upload_doc_voice_2",
+        "sampleDoc": "business_letter_head",
+        "proofOfProfession": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Student",
+        "nameUrdu": "طالب علم",
+        "reportValue": "STUDENT",
+        "voiceOver": "upload_doc_voice_1",
+        "sampleDoc": null,
+        "proofOfProfession": [
+          {
+            "nameEng": "Student Card",
+            "nameUrdu": "طالب علم کارڈ"
+          },
+          {
+            "nameEng": "Guardian Income Prove",
+            "nameUrdu": "گارڈین کی آمدنی کا ثبوت"
+          }
+        ]
+      }
+    ],
+    "sourceOfFunds": [
+      {
+        "nameEng": "Agriculture",
+        "nameUrdu": "زرعی",
+        "showNote": false,
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": "land_document",
+        "proofOfFunds": [
+          {
+            "nameEng": "Land Documents",
+            "nameUrdu": "زمین کے دستاویزات"
+          }
+        ]
+      },
+      {
+        "nameEng": "Enterprise",
+        "nameUrdu": "اینٹرپرائز",
+        "voiceOver": "upload_doc_voice_2",
+        "showNote": true,
+        "sampleDoc": "business_letter_head",
+        "proofOfFunds": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Family Business",
+        "nameUrdu": "خاندانی کاروبار",
+        "voiceOver": "upload_doc_voice_2",
+        "sampleDoc": "business_letter_head",
+        "showNote": true,
+        "proofOfFunds": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Home Remittance",
+        "nameUrdu": "ہوم ریمٹنس",
+        "showNote": false,
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": null,
+        "proofOfFunds": [
+          {
+            "nameEng": "Remittance Receipt",
+            "nameUrdu": "ریمٹنس رسید"
+          }
+        ]
+      },
+      {
+        "nameEng": "Livestock",
+        "nameUrdu": "مویشیوں",
+        "voiceOver": "upload_doc_voice_2",
+        "showNote": true,
+        "sampleDoc": "business_letter_head",
+        "proofOfFunds": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      },
+      {
+        "nameEng": "Property Rent",
+        "nameUrdu": "جائیداد کرایہ",
+        "showNote": false,
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": null,
+        "proofOfFunds": [
+          {
+            "nameEng": "Rental Agreement",
+            "nameUrdu": "کرایہ کا معاہدہ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Retired",
+        "nameUrdu": "ریٹائرڈ",
+        "showNote": false,
+        "voiceOver": "upload_doc_voice_5",
+        "sampleDoc": null,
+        "proofOfFunds": [
+          {
+            "nameEng": "Pension Card",
+            "nameUrdu": "پینشن کارڈ"
+          }
+        ]
+      },
+      {
+        "nameEng": "Salary",
+        "nameUrdu": "تنخواہ",
+        "voiceOver": "upload_doc_voice_4",
+        "showNote": false,
+        "sampleDoc": "salary_slip",
+        "proofOfFunds": [
+          {
+            "nameEng": "Recent Salary Slip (Within last 3 months)",
+            "nameUrdu": "حالیہ تنخواہ کی سلپ (پچھلے 3 ماہ کے اندر)"
+          }
+        ]
+      },
+      {
+        "nameEng": "Stock/Investment",
+        "nameUrdu": "اسٹاک / سرمایہ کاری",
+        "voiceOver": "upload_doc_voice_2",
+        "sampleDoc": "business_letter_head",
+        "showNote": true,
+        "proofOfFunds": [
+          {
+            "nameEng": "Written Request on Business Letter Head",
+            "nameUrdu": "بزنس ہیڈ پر تحریر کی درخواست"
+          }
+        ]
+      }
+
+    ]
+  },
+  "msgCd": "CMM00000",
+  "msgInfo": ""
+}

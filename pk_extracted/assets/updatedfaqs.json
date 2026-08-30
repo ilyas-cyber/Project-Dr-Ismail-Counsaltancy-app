@@ -1,0 +1,1248 @@
+{
+  "body": {
+    "allFaq": [
+      {
+        "englishAnswer": "IPhone users can download the easypaisa application from the iOs App Store by searching for the application by the name. Android users can do the same by going to the android Play Store in their mobile phones.",
+        "englishImgUrl": "",
+        "englishQuestion": "Where can i download the easypaisa mobile application?",
+        "id": "0a7c5af221fe4040b516c14c75e412bd",
+        "sort": "1",
+        "urduAnswer": "IPhone users can download the easypaisa application from the iOs App Store by searching for the application by the name. Android users can do the same by going to the android Play Store in their mobile phones.",
+        "urduImgUrl": "",
+        "urduQuestion": "Where can i download the easypaisa mobile application?"
+      },
+      {
+        "englishAnswer": "An easypaisa mobile account is an easy to use actual bank account, available for all networks to access from their own mobile phones at any time. ",
+        "englishImgUrl": "",
+        "englishQuestion": "What is an easypaisa mobile account?",
+        "id": "d26b357448a845679b321587706a53fb",
+        "sort": "2",
+        "urduAnswer": "An easypaisa mobile account is an easy to use actual bank account, available for all networks to access from their own mobile phones at any time. ",
+        "urduImgUrl": "",
+        "urduQuestion": "What is an easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users from all mobile networks can create and use their easypaisa mobile accounts by downloading the easypaisa application on their mobile phone.",
+        "englishImgUrl": "",
+        "englishQuestion": "Who can be an easypaisa Mobile Account subscriber?",
+        "id": "06e7758491d14393a8925ea607f167ef",
+        "sort": "3",
+        "urduAnswer": "Users from all mobile networks can create and use their easypaisa mobile accounts by downloading the easypaisa application on their mobile phone.",
+        "urduImgUrl": "",
+        "urduQuestion": "Who can be an easypaisa Mobile Account subscriber?"
+      },
+      {
+        "englishAnswer": "Opening an easypaisa mobile account is free of cost for all users.",
+        "englishImgUrl": "",
+        "englishQuestion": "Are there any charges for opening an easypaisa mobile account?",
+        "id": "e69e6adb4acb4e8fbc4f84375b3fe541",
+        "sort": "4",
+        "urduAnswer": "Opening an easypaisa mobile account is free of cost for all users.",
+        "urduImgUrl": "",
+        "urduQuestion": "Are there any charges for opening an easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "In order to create an easypaisa account, users need to have an active mobile number and CNIC.",
+        "englishImgUrl": "",
+        "englishQuestion": "What are the requirements for opening an easypaisa mobile account?",
+        "id": "02196612d78242a08ab3cdcf4d5cf0d2",
+        "sort": "6",
+        "urduAnswer": "In order to create an easypaisa account, users need to have an active mobile number and CNIC.",
+        "urduImgUrl": "",
+        "urduQuestion": "What are the requirements for opening an easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Telenor users can create an easypaisa mobile account by following these steps:\n•\tDownload the easypaisa application from Play Store (Android) or the iOs App Store (IPhone).\n•\tOpen the easypaisa application on your smartphone.\n•\tEnter your mobile number and click ‘Next’.\n•\tEnter your CNIC number and Date of Issuance as shown in the application and click ‘Register.\n•\tWait while the OTP is auto-fetched.\n•\tCreate your 5-digit pin and you are ready to Login to your easypaisa mobile account. \n",
+        "englishImgUrl": "",
+        "englishQuestion": "I am a Telenor user. How can i create an easypaisa mobile account?",
+        "id": "46a10ca332584b8c95310eec3cfc4989",
+        "sort": "7",
+        "urduAnswer": "Telenor users can create an easypaisa mobile account by following these steps:\n•\tDownload the easypaisa application from Play Store (Android) or the iOs App Store (IPhone).\n•\tOpen the easypaisa application on your smartphone.\n•\tEnter your mobile number and click ‘Next’.\n•\tEnter your CNIC number and Date of Issuance as shown in the application and click ‘Register.\n•\tWait while the OTP is auto-fetched.\n•\tCreate your 5-digit pin and you are ready to Login to your easypaisa mobile account. \n",
+        "urduImgUrl": "",
+        "urduQuestion": "I am a Telenor user. How can i create an easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tDownload the easypaisa application from Play Store (Android) or the iOs App Store (IPhone).\n•\tOpen the easypaisa application on your smartphone.\n•\tEnter your mobile number and click ‘Next’.\n•\tEnter your CNIC number and Date of Issuance as shown in the application and click ‘Register.\n•\tWait while the OTP is auto-fetched.\n•\tCreate your 5-digit pin and you are ready to Login to your easypaisa mobile account.\n•\tYou will login to the application with one debit and one credit limit.\n•\tYou will login to the application. To get full account privileges, you will have to provide the answer to the secret question.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "I am a non-Telenor user. How can i create an easypaisa mobile account?",
+        "id": "00416e61102743759ae7d12c3cdf7b9a",
+        "sort": "8",
+        "urduAnswer": "•\tDownload the easypaisa application from Play Store (Android) or the iOs App Store (IPhone).\n•\tOpen the easypaisa application on your smartphone.\n•\tEnter your mobile number and click ‘Next’.\n•\tEnter your CNIC number and Date of Issuance as shown in the application and click ‘Register.\n•\tWait while the OTP is auto-fetched.\n•\tCreate your 5-digit pin and you are ready to Login to your easypaisa mobile account.\n•\tYou will login to the application with one debit and one credit limit.\n•\tYou will login to the application. To get full account privileges, you will have to provide the answer to the secret question.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "I am a non-Telenor user. How can i create an easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Open ‘Store Locator’ on the easypaisa application to find easypaisa shops near you. Users need to have their location services enabled on their phones.",
+        "englishImgUrl": "",
+        "englishQuestion": "Is there any easypaisa store near me?",
+        "id": "a1a4ccc49a3b428b922d4e906f8405e6",
+        "sort": "9",
+        "urduAnswer": "Open ‘Store Locator’ on the easypaisa application to find easypaisa shops near you. Users need to have their location services enabled on their phones.",
+        "urduImgUrl": "",
+        "urduQuestion": "Is there any easypaisa store near me?"
+      },
+      {
+        "englishAnswer": "If your CNIC has been used once to create an easypaisa mobile account, you cannot use it again.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i open more than one easypaisa mobile accounts?",
+        "id": "8ed1dedfa43540798b36b2fafb76223c",
+        "sort": "10",
+        "urduAnswer": "If your CNIC has been used once to create an easypaisa mobile account, you cannot use it again.",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i open more than one easypaisa mobile accounts?"
+      },
+      {
+        "englishAnswer": "easypaisa mobile account is a microfinance bank account which needs customer identity to be verified. This is why it is necessary to have a valid CNIC to create an easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "Why do i need a CNIC to create an easypaisa mobile account?",
+        "id": "e159c3ac0a8d493bad36a9688f6fcedb",
+        "sort": "11",
+        "urduAnswer": "easypaisa mobile account is a microfinance bank account which needs customer identity to be verified. This is why it is necessary to have a valid CNIC to create an easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "Why do i need a CNIC to create an easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users can only open their account by providing valid CNIC credentials.",
+        "englishImgUrl": "",
+        "englishQuestion": "I do not remember my CNIC credentials. Can i still create an easypaisa account?",
+        "id": "2f34d1eb25eb4b68b34fac037020093f",
+        "sort": "12",
+        "urduAnswer": "Users can only open their account by providing valid CNIC credentials.",
+        "urduImgUrl": "",
+        "urduQuestion": "I do not remember my CNIC credentials. Can i still create an easypaisa account?"
+      },
+      {
+        "englishAnswer": "Users cannot create an easypaisa account without an active CNIC.",
+        "englishImgUrl": "",
+        "englishQuestion": "My CNIC has expired. Can i create an easypaisa mobile account?",
+        "id": "89eebd13e3644709995e679b69ec2944",
+        "sort": "13",
+        "urduAnswer": "Users cannot create an easypaisa account without an active CNIC.",
+        "urduImgUrl": "",
+        "urduQuestion": "My CNIC has expired. Can i create an easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "In order to change the CNIC number linked to an account, call the easypaisa helpline. Telenor users can call 3737 and non-Telenor users can call 042-111-003-737 from their mobile phone",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i change the CNIC number linked to my mobile account?",
+        "id": "3392e7bc9c5f47178b2c97d26f070378",
+        "sort": "14",
+        "urduAnswer": "In order to change the CNIC number linked to an account, call the easypaisa helpline. Telenor users can call 3737 and non-Telenor users can call 042-111-003-737 from their mobile phone",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i change the CNIC number linked to my mobile account?"
+      },
+      {
+        "englishAnswer": "If an account already exists on the CNIC the user has provided, he must call the easypaisa helpline and get himself verified and the account can be migrated. Telenor users can call 3737 and non-Telenor users can call 042-111-003-737 from their mobile phone.",
+        "englishImgUrl": "",
+        "englishQuestion": "What if an account already exists on my CNIC?",
+        "id": "11163b3996fe4c769753045436bd40c6",
+        "sort": "15",
+        "urduAnswer": "If an account already exists on the CNIC the user has provided, he must call the easypaisa helpline and get himself verified and the account can be migrated. Telenor users can call 3737 and non-Telenor users can call 042-111-003-737 from their mobile phone.",
+        "urduImgUrl": "",
+        "urduQuestion": "What if an account already exists on my CNIC?"
+      },
+      {
+        "englishAnswer": "If an account already exists on the mobile number the user has provided but not on the corresponding CNIC, he must call the easypaisa helpline and get himself verified and the account can be migrated. Telenor users can call 3737 and non-Telenor users can call 042-111-003-737 from their mobile phone.",
+        "englishImgUrl": "",
+        "englishQuestion": "What if an account already exists on my mobile number?",
+        "id": "24a2808e5d774cc4899c30219637e7a7",
+        "sort": "16",
+        "urduAnswer": "If an account already exists on the mobile number the user has provided but not on the corresponding CNIC, he must call the easypaisa helpline and get himself verified and the account can be migrated. Telenor users can call 3737 and non-Telenor users can call 042-111-003-737 from their mobile phone.",
+        "urduImgUrl": "",
+        "urduQuestion": "What if an account already exists on my mobile number?"
+      },
+      {
+        "englishAnswer": "Users have the option to resend OTP 3 times in a day.",
+        "englishImgUrl": "",
+        "englishQuestion": "What do i do if i am not getting my OTP (One Time Password)?",
+        "id": "168e33b983be45be9a4544b64b59e8b5",
+        "sort": "17",
+        "urduAnswer": "Users have the option to resend OTP 3 times in a day.",
+        "urduImgUrl": "",
+        "urduQuestion": "What do i do if i am not getting my OTP (One Time Password)?"
+      },
+      {
+        "englishAnswer": "Users need to have access to the registered mobile number to be able to register and login to their easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "I do not have access to my registered mobile number. What do i do?",
+        "id": "938f368d655a43838ad8ca4d028d0217",
+        "sort": "18",
+        "urduAnswer": "Users need to have access to the registered mobile number to be able to register and login to their easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "I do not have access to my registered mobile number. What do i do?"
+      },
+      {
+        "englishAnswer": "Your easypaisa mobile account number is the same as your mobile number.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my easypaisa mobile account number?",
+        "id": "67e4e1db50f949ceb2753158e84cf7cf",
+        "sort": "19",
+        "urduAnswer": "Your easypaisa mobile account number is the same as your mobile number",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my easypaisa mobile account number?"
+      },
+      {
+        "englishAnswer": "Your pin is your secret passcode to your easypaisa Account. Do not share your pin with anyone under any circumstances.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my pin?",
+        "id": "78b1570c06424c96b8cbd5c742d641e8",
+        "sort": "21",
+        "urduAnswer": "Your pin is your secret passcode to your easypaisa Account. Do not share your pin with anyone under any circumstances.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my pin?"
+      },
+      {
+        "englishAnswer": "Open ‘My Account’ in the Application. Select ‘Manage Pin’. Click on ‘Change Pin’ to initiate the pin changing process.",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i change my pin?",
+        "id": "1765a33f86ba415a977b82d6f72d14a9",
+        "sort": "23",
+        "urduAnswer": "Open ‘My Account’ in the Application. Select ‘Manage Pin’. Click on ‘Change Pin’ to initiate the pin changing process.",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i change my pin?"
+      },
+      {
+        "englishAnswer": "You can create your PIN by clicking on the Create Pin option on the login screen.",
+        "englishImgUrl": "",
+        "englishQuestion": "How do i create my pin?",
+        "id": "6f67616a87fe45948c4a4a53d1d79999",
+        "sort": "23",
+        "urduAnswer": "You can create your PIN by clicking on the Create Pin option on the login screen.",
+        "urduImgUrl": "",
+        "urduQuestion": "How do i create my pin?"
+      },
+      {
+        "englishAnswer": "Enter your mobile number in application and when it asks for pin code, press the forget PIN button. You will have to put your CNIC number and new PIN twice. Then login to start using your mobile account again.",
+        "englishImgUrl": "",
+        "englishQuestion": "I forgot my pin. What do i do?",
+        "id": "c2cc326ed4c241f4abc1cd243f53aabd",
+        "sort": "24",
+        "urduAnswer": "Enter your mobile number in application and when it asks for pin code, press the forget PIN button. You will have to put your CNIC number and new PIN twice. Then login to start using your mobile account again.",
+        "urduImgUrl": "",
+        "urduQuestion": "I forgot my pin. What do i do?"
+      },
+      {
+        "englishAnswer": "Your pin:\n•\tMust be 5 digits\n•\tMust not be in ascending order (sequential).\n•\tMust not have more than 3 repeated characters.\n•\tMust not be an old PIN.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What are the rules for a correct pin?",
+        "id": "5667895eef2241d0884111d249cad295",
+        "sort": "24",
+        "urduAnswer": "Your pin:\n•\tMust be 5 digits\n•\tMust not be in ascending order (sequential).\n•\tMust not have more than 3 repeated characters.\n•\tMust not be an old PIN.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What are the rules for a correct pin?"
+      },
+      {
+        "englishAnswer": "Account is blocked after three wrong attempts of PIN Code. Telenor users can call 3737and OMO users can call 042-111-003-737 to reset the pin.",
+        "englishImgUrl": "",
+        "englishQuestion": "How many times can i re-enter a pin without getting blocked?",
+        "id": "14d63377c8854f6db3093dff1db2dbb1",
+        "sort": "25",
+        "urduAnswer": "Account is blocked after three wrong attempts of PIN Code. Telenor users can call 3737and OMO users can call 042-111-003-737 to reset the pin.",
+        "urduImgUrl": "",
+        "urduQuestion": "How many times can i re-enter a pin without getting blocked?"
+      },
+      {
+        "englishAnswer": "To reactivate, you need to reset your pin. Dial *786*8*1# from your mobile number and enter the 13-digit CNIC number for verification. After that, enter a new 5-digit pin and confirm it to reset the pin which will reactivate your account.",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i reactivate an account after it is blocked after attempting the wrong pin?",
+        "id": "699e7b29e153442fac78072eb5032122",
+        "sort": "26",
+        "urduAnswer": "To reactivate, you need to reset your pin. Dial *786*8*1# from your mobile number and enter the 13-digit CNIC number for verification. After that, enter a new 5-digit pin and confirm it to reset the pin which will reactivate your account.",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i reactivate an account after it is blocked after attempting the wrong pin?"
+      },
+      {
+        "englishAnswer": "If user account is already made but the user has no PIN, open the application after downloading it; enter your mobile number and CNIC. There will be an OTP Verification following which the application will land him on the PIN creation page where he can enter the new PIN and login to the easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "What do i do if my easypaisa mobile account is already made but i do not have the pin?",
+        "id": "9db07051c34444e2a5ece8b10cf95dfb",
+        "sort": "27",
+        "urduAnswer": "If user account is already made but the user has no PIN, open the application after downloading it; enter your mobile number and CNIC. There will be an OTP Verification following which the application will land him on the PIN creation page where he can enter the new PIN and login to the easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "What do i do if my easypaisa mobile account is already made but i do not have the pin?"
+      },
+      {
+        "englishAnswer": "Mobile Accounts encompass the same level of security that you have when using an ATM card. Each Mobile Account has a 5-digit secret PIN code which is required for each transaction. All transactions from the easypaisa Mobile application are encrypted using latest security techniques.",
+        "englishImgUrl": "",
+        "englishQuestion": "How secure is my account?",
+        "id": "e72ea01f09a44fdebe9637c68a0c5417",
+        "sort": "28",
+        "urduAnswer": "Mobile Accounts encompass the same level of security that you have when using an ATM card. Each Mobile Account has a 5-digit secret PIN code which is required for each transaction. All transactions from the easypaisa Mobile application are encrypted using latest security techniques.",
+        "urduImgUrl": "",
+        "urduQuestion": "How secure is my account?"
+      },
+      {
+        "englishAnswer": "easypaisa mobile application has two-factor security process i.e. Phone and PIN.  If a customer phone is stolen, the Application asks for PIN code on every login. User should keep his PIN safe.",
+        "englishImgUrl": "",
+        "englishQuestion": "Is my easypaisa account safe in case my mobile phone is stolen?",
+        "id": "beb91693e4d74bc49847e23fed04d371",
+        "sort": "29",
+        "urduAnswer": "easypaisa mobile application has two-factor security process i.e. Phone and PIN.  If a customer phone is stolen, the Application asks for PIN code on every login. User should keep his PIN safe.",
+        "urduImgUrl": "",
+        "urduQuestion": "Is my easypaisa account safe in case my mobile phone is stolen?"
+      },
+      {
+        "englishAnswer": "Account opening for Telenor and other users is free on the easypaisa mobile application.",
+        "englishImgUrl": "",
+        "englishQuestion": "Are there any charges for opening easypaisa account from the application?",
+        "id": "21d804d1ee9f4d839b9364cc1ce6ee8e",
+        "sort": "30",
+        "urduAnswer": "Account opening for Telenor and other users is free on the easypaisa mobile application.",
+        "urduImgUrl": "",
+        "urduQuestion": "Are there any charges for opening easypaisa account from the application?"
+      },
+      {
+        "englishAnswer": "Open the easypaisa application on your mobile and enter your mobile number. You will be sent an OTP which will be auto-fetched. This will take you to the PIN screen. Enter the PIN to Login to the easypaisa account.",
+        "englishImgUrl": "",
+        "englishQuestion": "How do i log in to my easypaisa mobile account?",
+        "id": "4f8a89fca426424ba84b94d7e7d38ded",
+        "sort": "31",
+        "urduAnswer": "Open the easypaisa application on your mobile and enter your mobile number. You will be sent an OTP which will be auto-fetched. This will take you to the PIN screen. Enter the PIN to Login to the easypaisa account.",
+        "urduImgUrl": "",
+        "urduQuestion": "How do i log in to my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "You can use your easypaisa mobile account using any mobile phone with the easypaisa application by providing your true credentials. However, you cannot access one account on two different mobiles simultaneously.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i use my easypaisa mobile account on a different mobile?",
+        "id": "fd6323c9a7d44f5e88501767b11e7714",
+        "sort": "32",
+        "urduAnswer": "You can use your easypaisa mobile account using any mobile phone with the easypaisa application by providing your true credentials. However, you cannot access one account on two different mobiles simultaneously.",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i use my easypaisa mobile account on a different mobile?"
+      },
+      {
+        "englishAnswer": "If an account has had no activity for 90 days, your account status turns to dormant. This is done in order to protect your account from the risk of fraudulent activities.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is a dormant account?",
+        "id": "d753f087f2ef45c88765c55e9b74879c",
+        "sort": "33",
+        "urduAnswer": "If an account has had no activity for 90 days, your account status turns to dormant. This is done in order to protect your account from the risk of fraudulent activities.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is a dormant account?"
+      },
+      {
+        "englishAnswer": "Your account is dormant because it has had no activity for the last 90 days.",
+        "englishImgUrl": "",
+        "englishQuestion": "Why is my easypaisa mobile account dormant?",
+        "id": "140c1e75a21345819a3d32e3ed7e9eb2",
+        "sort": "34",
+        "urduAnswer": "Your account is dormant because it has had no activity for the last 90 days.",
+        "urduImgUrl": "",
+        "urduQuestion": "Why is my easypaisa mobile account dormant?"
+      },
+      {
+        "englishAnswer": "To convert your account status from dormant to active, you need to deposit money into your easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i convert my account status from dormant to active?",
+        "id": "fb30f3cd97d440a3b9cc6628e6c54bd2",
+        "sort": "35",
+        "urduAnswer": "To convert your account status from dormant to active, you need to deposit money into your easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i convert my account status from dormant to active?"
+      },
+      {
+        "englishAnswer": "You can deposit money into your easypaisa mobile account in the following ways:\n•\tVisit the nearest easypaisa merchant, the merchant location can be found in the Store Locator given in the menu on the top left corner of your easypaisa application.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How do i add/deposit money into my easypaisa mobile account?",
+        "id": "5572f8bc2d1a4c38b16da39e761e7508",
+        "sort": "36",
+        "urduAnswer": "You can deposit money into your easypaisa mobile account in the following ways:\n•\tVisit the nearest easypaisa merchant, the merchant location can be found in the Store Locator given in the menu on the top left corner of your easypaisa application.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How do i add/deposit money into my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Cash deposit is free of charge.",
+        "englishImgUrl": "",
+        "englishQuestion": "Is there any fee to deposit money into my easypaisa mobile account?",
+        "id": "99fca8cd84c84d6ca9350f74b396413b",
+        "sort": "37",
+        "urduAnswer": "Cash deposit is free of charge.",
+        "urduImgUrl": "",
+        "urduQuestion": "Is there any fee to deposit money into my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\teasypaisa now offers ATM cards to all customers to withdraw cash from their easypaisa mobile account. easypaisa ATM cards work on all ATM(1-link and M-Net) locations across Pakistan. For Cash Withdrawal, the customer’s Mobile Account’s daily and monthly limits will be applicable.\n•\tUsers can visit any easypaisa merchant and withdraw money from their easypaisa mobile account.\n•\tUsers can transfer money to any conventional bank account and withdraw money from that account.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How do i withdraw money from my easypaisa mobile account?",
+        "id": "a0b821eb438947df979178b3359423fb",
+        "sort": "38",
+        "urduAnswer": "•\teasypaisa now offers ATM cards to all customers to withdraw cash from their easypaisa mobile account. easypaisa ATM cards work on all ATM(1-link and M-Net) locations across Pakistan. For Cash Withdrawal, the customer’s Mobile Account’s daily and monthly limits will be applicable.\n•\tUsers can visit any easypaisa merchant and withdraw money from their easypaisa mobile account.\n•\tUsers can transfer money to any conventional bank account and withdraw money from that account.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How do i withdraw money from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Every transaction would be charged at 1.75% (Incl. Tax) of transaction amount. However, no monthly or annual fee is charged for using the easypaisa ATM cards.",
+        "englishImgUrl": "",
+        "englishQuestion": "Is there any fee to withdraw money from my easypaisa mobile account?",
+        "id": "c59936fb46c342af8c3c77a153879b90",
+        "sort": "39",
+        "urduAnswer": "Every transaction would be charged at 1.75% (Incl. Tax) of transaction amount. However, no monthly or annual fee is charged for using the easypaisa ATM cards.",
+        "urduImgUrl": "",
+        "urduQuestion": "Is there any fee to withdraw money from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "If you are unable to withdraw money from your easypaisa mobile account, it is because of one or more of the following reasons:\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to withdraw money from my easypaisa mobile account?",
+        "id": "d3bd1c127dda4f40bbc05368bf799b67",
+        "sort": "40",
+        "urduAnswer": "If you are unable to withdraw money from your easypaisa mobile account, it is because of one or more of the following reasons:\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to withdraw money from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Using your easypaisa mobile account, users can send money to:\n•\tAny other easypaisa mobile account\n•\tAny CNIC holder\n•\tAny mobile number\n•\tAny Telenor Microfinance Bank account\n•\tAny other conventional bank account\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Who can i send money from my easypaisa mobile account?",
+        "id": "33a9351f06b7477d9e5b2d3c8479ff5a",
+        "sort": "41",
+        "urduAnswer": "Using your easypaisa mobile account, users can send money to:\n•\tAny other easypaisa mobile account\n•\tAny CNIC holder\n•\tAny mobile number\n•\tAny Telenor Microfinance Bank account\n•\tAny other conventional bank account\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Who can i send money from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ‘easypaisa Account’. \n•\tEnter Receivers mobile account number.\n•\tEnter the amount to be transferred.\n•\tPress ‘Transfer’.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i send money to another easypaisa mobile account holder?",
+        "id": "6b0f4e1b69614ea4b2d4783829c0d2cd",
+        "sort": "42",
+        "urduAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ‘easypaisa Account’. \n•\tEnter Receivers mobile account number.\n•\tEnter the amount to be transferred.\n•\tPress ‘Transfer’.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i send money to another easypaisa mobile account holder?"
+      },
+      {
+        "englishAnswer": "You might be unable to send money to another easypaisa mobile account because of one or more of the following reasons:\n•\tInvalid account number. Please enter the correct mobile account number\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to send money to another easypaisa mobile account holder?",
+        "id": "1c93ebcf88ea4ac88d84a6f495f852eb",
+        "sort": "43",
+        "urduAnswer": "You might be unable to send money to another easypaisa mobile account because of one or more of the following reasons:\n•\tInvalid account number. Please enter the correct mobile account number\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to send money to another easypaisa mobile account holder?"
+      },
+      {
+        "englishAnswer": "•\tFive transactions per month are free.\n•\t6th till 10th transactions are charged at 1% (Incl. tax) of the transaction amount.\n•\t11th and onwards transactions are charged at 2% (Incl. tax) of the transaction amount.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the price for sending money to another easypaisa account?",
+        "id": "5a84f32a3d0546c49d5b315711aba3db",
+        "sort": "44",
+        "urduAnswer": "•\tFive transactions per month are free.\n•\t6th till 10th transactions are charged at 1% (Incl. tax) of the transaction amount.\n•\t11th and onwards transactions are charged at 2% (Incl. tax) of the transaction amount.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the price for sending money to another easypaisa account?"
+      },
+      {
+        "englishAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ’CNIC’.\n•\tEnter Receiver’s mobile number.\n•\tEnter Receiver’s CNIC number.\n•\tEnter the amount to be transferred.\n•\tPress ‘Transfer’.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i send money on a CNIC?",
+        "id": "dc6d41ba6fc940fba52dd73a00cf2623",
+        "sort": "45",
+        "urduAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ’CNIC’.\n•\tEnter Receiver’s mobile number.\n•\tEnter Receiver’s CNIC number.\n•\tEnter the amount to be transferred.\n•\tPress ‘Transfer’.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i send money on a CNIC?"
+      },
+      {
+        "englishAnswer": "The following is the schedule of charges for sending money to a CNIC from an easypaisa mobile account: Please refer to fee detail in main menu",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the price for sending money to a CNIC?",
+        "id": "17c97165b6f54aa0a5274562e5800689",
+        "sort": "46",
+        "urduAnswer": "The following is the schedule of charges for sending money to a CNIC from an easypaisa mobile account: Please refer to fee detail in main menu",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the price for sending money to a CNIC?"
+      },
+      {
+        "englishAnswer": "You might be unable to send money to another because of one or more of the following reasons:\n•\tInvalid CNIC number. Please enter the correct number\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am I unable to send money to a CNIC?",
+        "id": "12d086536b25421da61b1c47713ae93f",
+        "sort": "47",
+        "urduAnswer": "You might be unable to send money to another because of one or more of the following reasons:\n•\tInvalid CNIC number. Please enter the correct number\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am I unable to send money to a CNIC?"
+      },
+      {
+        "englishAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ‘Mobile Number’.\n•\tEnter Receiver’s mobile account number.\n•\tEnter the amount to be transferred.\n•\tPress ‘Transfer’.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i send money on a mobile number?",
+        "id": "ac61a7b4a26548ebb0eb03bec17aee08",
+        "sort": "48",
+        "urduAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ‘Mobile Number’.\n•\tEnter Receiver’s mobile account number.\n•\tEnter the amount to be transferred.\n•\tPress ‘Transfer’.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i send money on a mobile number?"
+      },
+      {
+        "englishAnswer": "This transaction is free of cost.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the price for sending money to a mobile number?",
+        "id": "742135fa330c42e3b137566ccc92b410",
+        "sort": "49",
+        "urduAnswer": "This transaction is free of cost.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the price for sending money to a mobile number?"
+      },
+      {
+        "englishAnswer": "You might be unable to send money to another mobile number because of one or more of the following reasons:\n•\tInvalid mobile number. Please enter the correct number.\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am I unable to send money to a mobile number?",
+        "id": "3b63768826bf498f8c45871c685cf2af",
+        "sort": "50",
+        "urduAnswer": "You might be unable to send money to another mobile number because of one or more of the following reasons:\n•\tInvalid mobile number. Please enter the correct number.\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am I unable to send money to a mobile number?"
+      },
+      {
+        "englishAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ‘Telenor Microfinance Bank’.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i send money to a Telenor Microfinance Bank account?",
+        "id": "ccba2247f69d4ac0a004e36d03162690",
+        "sort": "51",
+        "urduAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ‘Telenor Microfinance Bank’.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i send money to a Telenor Microfinance Bank account?"
+      },
+      {
+        "englishAnswer": "The following is a schedule of charges for sending money to a Telenor Microfinance Bank Account: please refer to fee details in app menu",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the price for sending money to a Telenor Microfinance Bank account?",
+        "id": "3862b174e0ea45ba83a87921f30bf914",
+        "sort": "52",
+        "urduAnswer": "The following is a schedule of charges for sending money to a Telenor Microfinance Bank Account:",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the price for sending money to a Telenor Microfinance Bank account?"
+      },
+      {
+        "englishAnswer": "You might be unable to send money to a Telenor Microfinance Bank account because of one or more of the following reasons:\n•\tYou do not have any linked account.\n•\tInvalid Telenor Microfinance Bank account number. Please enter the correct number\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am I unable to send money to a Telenor Microfinance Bank account?",
+        "id": "3bccc543767b4bcd812001a6901501df",
+        "sort": "53",
+        "urduAnswer": "You might be unable to send money to a Telenor Microfinance Bank account because of one or more of the following reasons:\n•\tYou do not have any linked account.\n•\tInvalid Telenor Microfinance Bank account number. Please enter the correct number\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am I unable to send money to a Telenor Microfinance Bank account?"
+      },
+      {
+        "englishAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ‘Bank Account’.\n•\tChoose the bank whose account you want to send the money to.\n•\tEnter Receiver’s account number.\n•\tEnter the amount to be transferred.\n•\tEnter Receiver’s mobile number.\n•\tPress ‘Transfer’.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i send money to another bank account?",
+        "id": "06ca61806ec84d3687ace11ed62cb4ac",
+        "sort": "54",
+        "urduAnswer": "Open the easypaisa application and login to your account. Then follow the following steps:\n•\tOpen ‘Money Transfer’ from the main screen. \n•\tSelect ‘Bank Account’.\n•\tChoose the bank whose account you want to send the money to.\n•\tEnter Receiver’s account number.\n•\tEnter the amount to be transferred.\n•\tEnter Receiver’s mobile number.\n•\tPress ‘Transfer’.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i send money to another bank account?"
+      },
+      {
+        "englishAnswer": "The following is a schedule of charges for sending money to another bank account: Please refer to fee detail in app menu",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the price for sending money to another bank account?",
+        "id": "b023e0f1a0184018a51ce885ff60f211",
+        "sort": "55",
+        "urduAnswer": "The following is a schedule of charges for sending money to another bank account:",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the price for sending money to another bank account?"
+      },
+      {
+        "englishAnswer": "You might be unable to send money to another bank account because of one or more of the following reasons:\n•\tInvalid bank account number. Please enter the correct number\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am I unable to send money to another bank account?",
+        "id": "2139866fc0fd46d2a2d45c148e45b8ce",
+        "sort": "56",
+        "urduAnswer": "You might be unable to send money to another bank account because of one or more of the following reasons:\n•\tInvalid bank account number. Please enter the correct number\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am I unable to send money to another bank account?"
+      },
+      {
+        "englishAnswer": "Open the easypaisa application and login to your account. Tap on ‘Money Transfer’ followed by tap on ‘Bank Account’. This will show you all the banks on whose accounts you can send the money using your easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "Which banks' accounts can i send money to using my easypaisa mobile account?",
+        "id": "932c8d85617a4dfb91f9a15384e066a2",
+        "sort": "57",
+        "urduAnswer": "Open the easypaisa application and login to your account. Tap on ‘Money Transfer’ followed by tap on ‘Bank Account’. This will show you all the banks on whose accounts you can send the money using your easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "Which banks' accounts can i send money to using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "You can transfer money from CNIC to easypaisa mobile account. This transaction is free for all customers.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i transfer money from my CNIC to easypaisa mobile account?",
+        "id": "d7965fd111744687b274c22f5ca50b46",
+        "sort": "58",
+        "urduAnswer": "You can transfer money from CNIC to easypaisa mobile account. This transaction is free for all customers.",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i transfer money from my CNIC to easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Transaction history is a record of all the transactions made to and from your easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my transaction history?",
+        "id": "9180b5f714a248aeb1cc7cb0d07936ba",
+        "sort": "59",
+        "urduAnswer": "Transaction history is a record of all the transactions made to and from your easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my transaction history?"
+      },
+      {
+        "englishAnswer": "You can see your transaction history of your easypaisa mobile account for the last X days from your easypaisa application.",
+        "englishImgUrl": "",
+        "englishQuestion": "For what period can i see my transaction history from the application?",
+        "id": "68326163913246d481c75860d2b37846",
+        "sort": "60",
+        "urduAnswer": "You can see your transaction history of your easypaisa mobile account for the last X days from your easypaisa application.",
+        "urduImgUrl": "",
+        "urduQuestion": "For what period can i see my transaction history from the application?"
+      },
+      {
+        "englishAnswer": "Current balance is the monetary amount that is currently present in your easypaisa mobile account. It is displayed on the main screen of the application right below the name of the user.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my current balance?",
+        "id": "61ffed6408ef4896a25e22d2eed0a19b",
+        "sort": "61",
+        "urduAnswer": "Current balance is the monetary amount that is currently present in your easypaisa mobile account. It is displayed on the main screen of the application right below the name of the user.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my current balance?"
+      },
+      {
+        "englishAnswer": "Your daily sending limit is the maximum amount you can send from your easypaisa mobile account within one day.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my daily sending limit?",
+        "id": "b04f3f91487b4bc1b90ecce7503d12c0",
+        "sort": "62",
+        "urduAnswer": "Your daily sending limit is the maximum amount you can send from your easypaisa mobile account within one day.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my daily sending limit?"
+      },
+      {
+        "englishAnswer": "In order to increase your daily sending limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the process to increase my daily sending limit?",
+        "id": "b59e105a9570432084bfeab6633bfaf0",
+        "sort": "63",
+        "urduAnswer": "In order to increase your daily sending limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the process to increase my daily sending limit?"
+      },
+      {
+        "englishAnswer": "Your monthly sending limit is the maximum amount you can send from your easypaisa mobile account within one month.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my monthly sending limit?",
+        "id": "12269f47ce16480dba0321b062e9483b",
+        "sort": "64",
+        "urduAnswer": "Your monthly sending limit is the maximum amount you can send from your easypaisa mobile account within one month.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my monthly sending limit?"
+      },
+      {
+        "englishAnswer": "In order to increase your monthly sending limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the process to increase my monthly sending limit?",
+        "id": "3a5ca724dfda4a1bbac8128743647883",
+        "sort": "65",
+        "urduAnswer": "In order to increase your monthly sending limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the process to increase my monthly sending limit?"
+      },
+      {
+        "englishAnswer": "Your yearly sending limit is the maximum amount you can send from your easypaisa mobile account within a year.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my yearly sending limit?",
+        "id": "9b5c269d15b3496685fba6490dd23438",
+        "sort": "66",
+        "urduAnswer": "Your yearly sending limit is the maximum amount you can send from your easypaisa mobile account within a year.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my yearly sending limit?"
+      },
+      {
+        "englishAnswer": "In order to increase your yearly sending limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the process to increase my yearly sending limit?",
+        "id": "1e19c01ccedc4b3a81290108ec19ba79",
+        "sort": "67",
+        "urduAnswer": "In order to increase your yearly sending limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the process to increase my yearly sending limit?"
+      },
+      {
+        "englishAnswer": "Your daily receiving limit is the maximum amount you can receive in your easypaisa mobile account within one day.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my daily receiving limit?",
+        "id": "3acf56b5e6ad407987085b61301c8b1e",
+        "sort": "68",
+        "urduAnswer": "Your daily receiving limit is the maximum amount you can receive in your easypaisa mobile account within one day.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my daily receiving limit?"
+      },
+      {
+        "englishAnswer": "In order to increase your daily receiving limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the process to increase my daily receiving limit?",
+        "id": "18afed808a724bb599fd9f63eb130795",
+        "sort": "70",
+        "urduAnswer": "In order to increase your daily receiving limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the process to increase my daily receiving limit?"
+      },
+      {
+        "englishAnswer": "Your monthly receiving limit is the maximum amount you can receive in your easypaisa mobile account within one month",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my monthly receiving limit?",
+        "id": "6d96ea7ed519402583d90807079a1ed3",
+        "sort": "71",
+        "urduAnswer": "Your monthly receiving limit is the maximum amount you can receive in your easypaisa mobile account within one month",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my monthly receiving limit?"
+      },
+      {
+        "englishAnswer": "In order to increase your monthly receiving limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the process to increase my monthly receiving limit?",
+        "id": "624097651abe4ce78dc129589cb4fa1c",
+        "sort": "72",
+        "urduAnswer": "In order to increase your monthly receiving limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the process to increase my monthly receiving limit?"
+      },
+      {
+        "englishAnswer": "Your yearly receiving limit is the maximum amount you can receive in your easypaisa mobile account within one year.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is my yearly receiving limit?",
+        "id": "582701c51903457aae36d67fc66ea040",
+        "sort": "73",
+        "urduAnswer": "Your yearly receiving limit is the maximum amount you can receive in your easypaisa mobile account within one year.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is my yearly receiving limit?"
+      },
+      {
+        "englishAnswer": "In order to increase your yearly receiving limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the process to increase my yearly receiving limit?",
+        "id": "a3abcdeed1694375a0005f1762bb2dfc",
+        "sort": "74",
+        "urduAnswer": "In order to increase your yearly receiving limit, kindly visit your nearest Telenor Microfinance Bank with the following documents:\n•\tOriginal CNIC\n•\tProof of income\n•\tCopy of latest electricity bill\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the process to increase my yearly receiving limit?"
+      },
+      {
+        "englishAnswer": "Open the application after downloading it onto your phone and Login to your account. Tap on ‘Bill Payments’ to find out the bills that you can pay from your easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "What utility bills can i pay from my easypaisa mobile account?",
+        "id": "0cf018524eef44149f630a27a36a835c",
+        "sort": "75",
+        "urduAnswer": "Open the application after downloading it onto your phone and Login to your account. Tap on ‘Bill Payments’ to find out the bills that you can pay from your easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "What utility bills can i pay from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account. \n•\tTap on ‘Bill Payments’.\n•\tSelect the bill that you want to pay.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i pay utility bills from my easypaisa mobile account",
+        "id": "6adc78518fe242ed96a5f7ee3f0c021f",
+        "sort": "76",
+        "urduAnswer": "•\tLog in to your account. \n•\tTap on ‘Bill Payments’.\n•\tSelect the bill that you want to pay.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i pay utility bills from my easypaisa mobile account"
+      },
+      {
+        "englishAnswer": "Users might be unable to pay utility bills from the easypaisa mobile account due to the following reasons:\n•\tIncorrect input (consumer number, account number, reference number etc.).\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to pay utility bills from my easypaisa mobile account?",
+        "id": "f7ca183bb437478781a4247ca991fc25",
+        "sort": "77",
+        "urduAnswer": "Users might be unable to pay utility bills from the easypaisa mobile account due to the following reasons:\n•\tIncorrect input (consumer number, account number, reference number etc.).\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to pay utility bills from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "The fee for this is PKR 0.00 (This product is free for customers). Customer acting as agent or deemed/designated agents will be levied charges in line with Penalty Matrix Rate and Fee levied to agents as follows: Please see fee detail in app menu",
+        "englishImgUrl": "",
+        "englishQuestion": "Are there any charges for paying utility bills from easypaisa mobile account?",
+        "id": "36d11dd99d12478e9e42fd3e942a01d3",
+        "sort": "78",
+        "urduAnswer": "The fee for this is PKR 0.00 (This product is free for customers). Customer acting as agent or deemed/designated agents will be levied charges in line with Penalty Matrix Rate and Fee levied to agents as follows:",
+        "urduImgUrl": "",
+        "urduQuestion": "Are there any charges for paying utility bills from easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect Easyload from homescreen.\n•\tSelect contact or enter number.\n•\tSelect operator.\n•\tSelect or add transaction amount.\n•\tClick on “pay now” and complete transaction.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i easyload using my easypaisa mobile account?",
+        "id": "9b865f6bed214679a94bf794590fb938",
+        "sort": "79",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect Easyload from homescreen.\n•\tSelect contact or enter number.\n•\tSelect operator.\n•\tSelect or add transaction amount.\n•\tClick on “pay now” and complete transaction.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i easyload using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Using the easypaisa mobile application, you can easyload on all networks.",
+        "englishImgUrl": "",
+        "englishQuestion": "What networks can i send easyload to using my easypaisa mobile account?",
+        "id": "2ac7aed4a4964b1aa388c3e0c1242648",
+        "sort": "80",
+        "urduAnswer": "Using the easypaisa mobile application, you can easyload on all networks.",
+        "urduImgUrl": "",
+        "urduQuestion": "What networks can i send easyload to using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tThe amount you are entering is less than the minimum amount for the easyload.\n•\tThe amount you are entering is higher than the minimum amount for the easyload.\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to send easyload from my easypaisa mobile account?",
+        "id": "7ddaca9b6e01478299dfe267e9c21877",
+        "sort": "81",
+        "urduAnswer": "•\tThe amount you are entering is less than the minimum amount for the easyload.\n•\tThe amount you are entering is higher than the minimum amount for the easyload.\n•\tYour pin is incorrect. Please enter the correct pin.\n•\tYou have insufficient funds in your account. Please deposit more funds or lower your withdrawal amount.\n•\tYou have exceeded your daily/monthly/yearly limit. Please upgrade your account to Level X to increase your limit\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to send easyload from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "For Telenor numbers, ten transactions per month are free and subsequent are charged at PKR 2 (incl. tax). The transaction is free for other network operators.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is the fee to send easyload from my easypaisa mobile account?",
+        "id": "2a9dd3c65f39467ea6d29e84324aae31",
+        "sort": "81",
+        "urduAnswer": "For Telenor numbers, ten transactions per month are free and subsequent are charged at PKR 2 (incl. tax). The transaction is free for other network operators.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is the fee to send easyload from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users can easyload on postpaid numbers using their easypaisa mobile account in the following way:\n•\tLog In to your account.\n•\tSelect Easyload from homescreen.\n•\tToggle to postpaid.\n•\tSelect contact or enter number.\n•\tSelect operator.\n•\tAdd transaction amount\n•\tClick on “pay now” and complete transaction.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can I easyload on postpaid numbers using my easypaisa mobile account?",
+        "id": "b6e6401f7d704451aa123db0964d5b32",
+        "sort": "82",
+        "urduAnswer": "Users can easyload on postpaid numbers using their easypaisa mobile account in the following way:\n•\tLog In to your account.\n•\tSelect Easyload from homescreen.\n•\tToggle to postpaid.\n•\tSelect contact or enter number.\n•\tSelect operator.\n•\tAdd transaction amount\n•\tClick on “pay now” and complete transaction.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i easyload on postpaid numbers using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users can subscribe to  prepaid bundles using their easypaisa mobile account in the following way:\n•\tLog In to your account.\n•\tSelect Mobile Packages from homescreen.\n•\tSelect operator.\n•\tSelect category\n•\tSelect bundle\n•\tSelect contact or enter number\n•\tClick on “pay now” and complete transaction.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can I subscribe to  prepaid bundles using my easypaisa mobile account?",
+        "id": "328560ca280e40e7b6cba9cf5cc98ea5",
+        "sort": "83",
+        "urduAnswer": "Users can subscribe to  prepaid bundles using their easypaisa mobile account in the following way:\n•\tLog In to your account.\n•\tSelect Mobile Packages from homescreen.\n•\tSelect operator.\n•\tSelect category\n•\tSelect bundle\n•\tSelect contact or enter number\n•\tClick on “pay now” and complete transaction.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can I subscribe to  prepaid bundles using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users can subscribe to  Mobile Broadband Bundles using their easypaisa mobile account in the following way:\n•\tLog In to your account.\n•\tSelect Mobile Packages from homescreen.\n•\tToggle to device bundles.\n•\tSelect operator.\n•\tSelect category\n•\tSelect bundle\n•\tSelect contact or enter number\n•\tClick on “pay now” and complete transaction.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i subscribe to  Mobile Broadband bundles using my easypaisa mobile account?",
+        "id": "ba9162be94a64c1b9ec51dccc0d1c47b",
+        "sort": "84",
+        "urduAnswer": "Users can subscribe to  Mobile Broadband Bundles  using their easypaisa mobile account in the following way:\n•\tLog In to your account.\n•\tSelect Mobile Packages from homescreen.\n•\tToggle to device bundles.\n•\tSelect operator.\n•\tSelect category\n•\tSelect bundle\n•\tSelect contact or enter number\n•\tClick on “pay now” and complete transaction.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How Can i subscribe to  Mobile Broadband bundles using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "QR code payment is a contactless payment method where a payment is performed by scanning a QR code from the mobile application.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is a QR payment?",
+        "id": "3380067dfe3845b9a5eeb5db94b00f8d",
+        "sort": "85",
+        "urduAnswer": "QR code payment is a contactless payment method where a payment is performed by scanning a QR code from the mobile application.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is a QR payment?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account. \n•\tSelect ‘QR Payments’ from the bottom of the main screen.\n•\tScan any QR easypaisa or masterpass QR to pay.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i make a QR payment using my easypaisa mobile account?",
+        "id": "42ca498916214cb397bd35358ff7111a",
+        "sort": "86",
+        "urduAnswer": "•\tLog in to your account. \n•\tSelect ‘QR Payments’ from the bottom of the main screen.\n•\tScan any QR easypaisa or masterpass QR to pay.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i make a QR payment using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "A TILL is a specially designed Push payment solution for easypaisa mobile account customers. Merchants showcase their TILL number to customers on wall or as table talk. Customer can use that to make payments using their mobile accounts.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is a Till payment?",
+        "id": "8858c08ac75d4ee58447ff7d1c2c3749",
+        "sort": "87",
+        "urduAnswer": "A TILL is a specially designed Push payment solution for easypaisa mobile account customers. Merchants showcase their TILL number to customers on wall or as table talk. Customer can use that to make payments using their mobile accounts.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is a Till payment?"
+      },
+      {
+        "englishAnswer": "A TILL is a 6 digit number assigned to the easypaisa merchants as unique identifier. It is just like bank account number where you can ask someone to transfer funds to. ",
+        "englishImgUrl": "",
+        "englishQuestion": "What is a Till number?",
+        "id": "75e4913ac83347968b407440a7a94d34",
+        "sort": "88",
+        "urduAnswer": "A TILL is a 6 digit number assigned to the easypaisa merchants as unique identifier. It is just like bank account number where you can ask someone to transfer funds to. ",
+        "urduImgUrl": "",
+        "urduQuestion": "What is a Till number?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’ from the main screen.\n•\tTap on Till Payment.\n•\tEnter the amount.\n•\tTap Pay.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i make a Till payment using my easypaisa mobile account?",
+        "id": "49ec0108c4214ed3bd52a365aaecc57e",
+        "sort": "89",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’ from the main screen.\n•\tTap on Till Payment.\n•\tEnter the amount.\n•\tTap Pay.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i make a Till payment using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "This could be due to the following reasons:\n•\tThe Till number is incorrect.\n•\tThe amount exceeds your current balance. \n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to make a Till payment from my easypaisa mobile account?",
+        "id": "cfc8a453042949b49aebfc99ec5086fa",
+        "sort": "90",
+        "urduAnswer": "This could be due to the following reasons:\n•\tThe Till number is incorrect.\n•\tThe amount exceeds your current balance. \n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to make a Till payment from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Using this feature, customers can make online payments to easypay’s partner online businesses to buy things on the internet.",
+        "englishImgUrl": "",
+        "englishQuestion": "What are online payments?",
+        "id": "f13086d79d484bcf9d8c115a3012495e",
+        "sort": "91",
+        "urduAnswer": "Using this feature, customers can make online payments to easypay’s partner online businesses to buy things on the internet.",
+        "urduImgUrl": "",
+        "urduQuestion": "What are online payments?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’ from the main screen.\n•\tTap on Online Payments.\n•\tEnter the token number.\n•\tTap Pay.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i make online payments from my easypaisa mobile account?",
+        "id": "98711aa2d3524c59839ab02e0af7a279",
+        "sort": "92",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’ from the main screen.\n•\tTap on Online Payments.\n•\tEnter the token number.\n•\tTap Pay.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i make online payments from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users might be unable to make online payments in the following cases:\n•\tInvalid Token Number (Customer not found)\n•\tInsufficient Account Balance\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to make online payments using my Ea4.\tWhy am i unable to make online payments using my easypaisa mobile account?",
+        "id": "94db00c34c4243dc892a56090c506048",
+        "sort": "93",
+        "urduAnswer": "Users might be unable to make online payments in the following cases:\n•\tInvalid Token Number (Customer not found)\n•\tInsufficient Account Balance\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to make online payments using my Ea4.\tWhy am i unable to make online payments using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "You can purchase tickets by going to the ‘Payments’ menu from the main screen of your easypaisa application.",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i purchase tickets from my easypaisa mobile account?",
+        "id": "26b41d5037c2429eb9452e64b5acb975",
+        "sort": "94",
+        "urduAnswer": "You can purchase tickets by going to the ‘Payments’ menu from the main screen of your easypaisa application.",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i purchase tickets from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "To find what tickets you can pay for using your easypaisa mobile account, please tap on ‘Ticketing’ in the Payments menu that you can open from your main screen. The drop-down menu will show you the companies whose tickets you can purchase from your easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "What tickets can i purchase from my easypaisa mobile account?",
+        "id": "f19cb775dccb492697c371047589a21d",
+        "sort": "95",
+        "urduAnswer": "To find what tickets you can pay for using your easypaisa mobile account, please tap on ‘Ticketing’ in the Payments menu that you can open from your main screen. The drop-down menu will show you the companies whose tickets you can purchase from your easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "What tickets can i purchase from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users might be unable to purchase tickets in the following cases:\n•\tInvalid input (Card ID, Reservation # etc.)\n•\tInsufficient Account Balance\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to purchase tickets using my easypaisa mobile account?",
+        "id": "75e440bcc5d04b7382f139fdd048ad08",
+        "sort": "96",
+        "urduAnswer": "Users might be unable to purchase tickets in the following cases:\n•\tInvalid input (Card ID, Reservation # etc.)\n•\tInsufficient Account Balance\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to purchase tickets using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "All users can make donations from their easypaisa mobile account through the easypaisa application on their phones.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i make donations using my easypaisa mobile account?",
+        "id": "9b10b9cffeda46ed899410061a527434",
+        "sort": "97",
+        "urduAnswer": "All users can make donations from their easypaisa mobile account through the easypaisa application on their phones.",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i make donations using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Donations’ to find out the organizations you can donate to through your easypaisa mobile account.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Who can i donate using my easypaisa mobile account?",
+        "id": "703f98bc91504f41ba21594aee1d720e",
+        "sort": "98",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Donations’ to find out the organizations you can donate to through your easypaisa mobile account.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Who can i donate using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Donations’ and choose the receiving organization.\n•\tEnter amount to be donated.\n•\tClick Pay.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i make donations using my easypaisa mobile account?",
+        "id": "20d41f13d39f4f8ba93a0a097513ebc2",
+        "sort": "99",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Donations’ and choose the receiving organization.\n•\tEnter amount to be donated.\n•\tClick Pay.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i make donations using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users might be unable to make donations if the amount they want to donate is insufficient in their account.",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to make donations using my easypaisa mobile account?",
+        "id": "005a81c494ae4aa88fac443e624b7622",
+        "sort": "100",
+        "urduAnswer": "Users might be unable to make donations if the amount they want to donate is insufficient in their account.",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to make donations using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users can pay challans from their easypaisa mobile account through the easypaisa application on their phones.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i pay challans using my easypaisa mobile account?",
+        "id": "15094bfae8fe410a984f5fa4215e18f7",
+        "sort": "101",
+        "urduAnswer": "Users can pay challans from their easypaisa mobile account through the easypaisa application on their phones.",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i pay challans using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Challans’ to find out the authorities whose challans you can pay through your easypaisa mobile account\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What challans can i pay using my easypaisa mobile account?",
+        "id": "3b58e84ecf044c0b9454107e807f4b54",
+        "sort": "102",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Challans’ to find out the authorities whose challans you can pay through your easypaisa mobile account\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What challans can i pay using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Challans’ and choose the appropriate  authority.\n•\tEnter the registration number.\n•\tClick Pay\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i pay challans using my easypaisa mobile account?",
+        "id": "f14fdb64b1cc47348c51c0db870efc91",
+        "sort": "103",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Challans’ and choose the appropriate  authority.\n•\tEnter the registration number.\n•\tClick Pay\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i pay challans using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "User might be unable to pay challans in the following cases:\n•\tThe challan has already been paid.\n•\tThe registration number is incorrect.\n•\tInsufficient account balance.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to pay challans using my easypaisa mobile account?",
+        "id": "7568ab641d924ce1af474e1e5e4efa6e",
+        "sort": "104",
+        "urduAnswer": "User might be unable to pay challans in the following cases:\n•\tThe challan has already been paid.\n•\tThe registration number is incorrect.\n•\tInsufficient account balance.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to pay challans using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "User might be unable to pay challans in the following cases:\n•\tThe challan has already been paid.\n•\tThe registration number is incorrect.\n•\tInsufficient account balance.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to pay challans using my easypaisa mobile account?",
+        "id": "1669aff1be2c41ff952eb50bb39e2001",
+        "sort": "105",
+        "urduAnswer": "User might be unable to pay challans in the following cases:\n•\tThe challan has already been paid.\n•\tThe registration number is incorrect.\n•\tInsufficient account balance.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to pay challans using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users can pay loan repayments from their easypaisa mobile account through the easypaisa application on their phones.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i pay loan repayments from my easypaisa mobile account?",
+        "id": "4311711910904c30843245a98c0f0f6f",
+        "sort": "106",
+        "urduAnswer": "Users can pay loan repayments from their easypaisa mobile account through the easypaisa application on their phones.",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i pay loan repayments from my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Loan Repayments’ to find out the companies whose loans you can pay through your easypaisa mobile account.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What loans can i repay using my easypaisa mobile account?",
+        "id": "a2adf515fa0749818901144d170227b5",
+        "sort": "107",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Loan Repayments’ to find out the companies whose loans you can pay through your easypaisa mobile account.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What loans can i repay using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Loan Repayments’ and choose the appropriate company.\n•\tEnter the input (borrower ID, order number, etc.)\n•\tClick Pay\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i repay loans using my easypaisa mobile account?",
+        "id": "22dd0c2294d34fa0840bb5110363c67e",
+        "sort": "108",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Loan Repayments’ and choose the appropriate company.\n•\tEnter the input (borrower ID, order number, etc.)\n•\tClick Pay\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i repay loans using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "User might be unable to pay challans in the following cases:\n•\tThe loan has already been repaid.\n•\tThe input (borrower ID, order number etc.) is incorrect.\n•\tInsufficient account balance.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to repay loans using my easypaisa mobile account?",
+        "id": "0e68fb1ec4844a5b94e1ca256c8a86e9",
+        "sort": "109",
+        "urduAnswer": "User might be unable to pay challans in the following cases:\n•\tThe loan has already been repaid.\n•\tThe input (borrower ID, order number etc.) is incorrect.\n•\tInsufficient account balance.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to repay loans using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Fee Collection’ to find out the institutes and companies whose fees you can pay through your easypaisa mobile account.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "What fees can i pay using my easypaisa mobile account?",
+        "id": "83bef8d9e43a46ad9b2114e6846f2f6a",
+        "sort": "110",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Fee Collection’ to find out the institutes and companies whose fees you can pay through your easypaisa mobile account.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "What fees can i pay using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Fee Collections’ and choose the appropriate institute or company.\n•\tEnter the input (student ID, captain’s mobile number, etc.)\n•\tClick Pay.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i pay fees using my easypaisa mobile account?",
+        "id": "ed8578f0be124cbbaaae56a1219662b1",
+        "sort": "111",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Payments’.\n•\tTap on ‘Fee Collections’ and choose the appropriate institute or company.\n•\tEnter the input (student ID, captain’s mobile number, etc.)\n•\tClick Pay.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i pay fees using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "User might be unable to pay fees in the following cases:\n•\tThe fee has already been paid.\n•\tThe input (student ID, captain’s mobile number etc.) is incorrect.\n•\tInsufficient account balance\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am i unable to repay fees using my easypaisa mobile account?",
+        "id": "ba24b5ba684e493cbe193a36acc4d633",
+        "sort": "112",
+        "urduAnswer": "User might be unable to pay fees in the following cases:\n•\tThe fee has already been paid.\n•\tThe input (student ID, captain’s mobile number etc.) is incorrect.\n•\tInsufficient account balance\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am i unable to repay fees using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "This feature allows easypaisa users to make cash deposit and cash withdrawal from selected easypaisa retailers using the QR scanner within the easypaisa application.",
+        "englishImgUrl": "",
+        "englishQuestion": "What is Cash in Cash Out feature?",
+        "id": "ae82cd8f9aa4430baceb6875a529bcae",
+        "sort": "113",
+        "urduAnswer": "This feature allows easypaisa users to make cash deposit and cash withdrawal from selected easypaisa retailers using the QR scanner within the easypaisa application.",
+        "urduImgUrl": "",
+        "urduQuestion": "What is Cash in Cash Out feature?"
+      },
+      {
+        "englishAnswer": "OTC retailers with QR stickers in their stores.",
+        "englishImgUrl": "",
+        "englishQuestion": "Where are QR codes acceptable for Cash In Cash Out feature?",
+        "id": "79269cd027ba4108a230acc8bdaad879",
+        "sort": "114",
+        "urduAnswer": "OTC retailers with QR stickers in their stores.",
+        "urduImgUrl": "",
+        "urduQuestion": "Where are QR codes acceptable for Cash In Cash Out feature?"
+      },
+      {
+        "englishAnswer": "Please update the application to the latest version to be able to use this feature.",
+        "englishImgUrl": "",
+        "englishQuestion": "I cannot see the Cash In Cash Out feature. What do i do?",
+        "id": "a173d01ec7b849e4b0f3a0a8094d0273",
+        "sort": "115",
+        "urduAnswer": "Please update the application to the latest version to be able to use this feature.",
+        "urduImgUrl": "",
+        "urduQuestion": "I cannot see the Cash In Cash Out feature. What do i do?"
+      },
+      {
+        "englishAnswer": "When the QR scanner is open in the Cash In Cash Out option, the application asks for Camera Permission. In case it doesn’t please ask customer to allow permission for easypaisa Application to access Camera. This can be done from the phone setting.",
+        "englishImgUrl": "",
+        "englishQuestion": "I cannot access the QR scanner. What do i do?",
+        "id": "fef786c461784cb0bdd467e8a9b4c535",
+        "sort": "117",
+        "urduAnswer": "When the QR scanner is open in the Cash In Cash Out option, the application asks for Camera Permission. In case it doesn’t please ask customer to allow permission for easypaisa Application to access Camera. This can be done from the phone setting.",
+        "urduImgUrl": "",
+        "urduQuestion": "I cannot access the QR scanner. What do i do?"
+      },
+      {
+        "englishAnswer": "A sticker will be pasted on the shop where QR based Cash IN and Cash Out is enabled. In case a user tries to scan a QR code against a retailer who is not authorized, he will get the following message:\n\t“This retailer is not enabled for Cash In Cash Out feature”\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How do i know if the retailer is enabled for Cash In Cash Out feature?",
+        "id": "c85bbd5d498140c683870f3b96647477",
+        "sort": "118",
+        "urduAnswer": "A sticker will be pasted on the shop where QR based Cash IN and Cash Out is enabled. In case a user tries to scan a QR code against a retailer who is not authorized, he will get the following message:\n\t“This retailer is not enabled for Cash In Cash Out feature”\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How do i know if the retailer is enabled for Cash In Cash Out feature?"
+      },
+      {
+        "englishAnswer": "•\tCash-In:  There would be no incentive for customers on cash deposit through QR.\n•\tCash-Out:  On cash withdrawal transactions, 30% discount would be given to customers which means fee would be 1.25% (incl. tax) or PKR 3 per transaction whichever is higher.\n•\tCustomer’s incentive would be given to any customer for 3 months only. No incentive would be given after 3 months to same customer.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Is there any reward for using Cash In Cash Out feature?",
+        "id": "c3ade3e59ec14103b50f0c7471f29779",
+        "sort": "119",
+        "urduAnswer": "•\tCash-In:  There would be no incentive for customers on cash deposit through QR.\n•\tCash-Out:  On cash withdrawal transactions, 30% discount would be given to customers which means fee would be 1.25% (incl. tax) or PKR 3 per transaction whichever is higher.\n•\tCustomer’s incentive would be given to any customer for 3 months only. No incentive would be given after 3 months to same customer.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Is there any reward for using Cash In Cash Out feature?"
+      },
+      {
+        "englishAnswer": "Users can buy insurance products offered by Telenor Microfinance Bank on their easypaisa mobile accounts through the easypaisa mobile application.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i buy insurance products using my easypaisa mobile account?",
+        "id": "73527650d36f4aa086990f68d80d18f9",
+        "sort": "120",
+        "urduAnswer": "Users can buy insurance products offered by Telenor Microfinance Bank on their easypaisa mobile accounts through the easypaisa mobile application.",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i buy insurance products using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users can tap on ‘Insurance’ after logging in to their account on the easypaisa application to find the easypaisa products they can buy on their easypaisa mobile account.",
+        "englishImgUrl": "",
+        "englishQuestion": "What insurance products can i buy using my easypaisa mobile account?",
+        "id": "eb2c0dc7500544479c90544c99aa9e64",
+        "sort": "121",
+        "urduAnswer": "Users can tap on ‘Insurance’ after logging in to their account on the easypaisa application to find the easypaisa products they can buy on their easypaisa mobile account.",
+        "urduImgUrl": "",
+        "urduQuestion": "What insurance products can i buy using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘Insurance’ from the main screen.\n•\tSelect the insurance product you wish to subscribe to.\n•\tEnter the input for the plan.\n•\tClick on Confirm to subscribe to the plan.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can I buy insurance products using my easypaisa mobile account?",
+        "id": "59703bd0f88344b3bf041347bdc9170d",
+        "sort": "123",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘Insurance’ from the main screen.\n•\tSelect the insurance product you wish to subscribe to.\n•\tEnter the input for the plan.\n•\tClick on Confirm to subscribe to the plan.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can I buy insurance products using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "Users can receive international remittances on their easypaisa mobile account using the easypaisa application on their phone.",
+        "englishImgUrl": "",
+        "englishQuestion": "Can i receive international remittances using my easypaisa mobile account?",
+        "id": "4dd1ae1c53044d7a92523048fa1715d5",
+        "sort": "124",
+        "urduAnswer": "Users can receive international remittances on their easypaisa mobile account using the easypaisa application on their phone.",
+        "urduImgUrl": "",
+        "urduQuestion": "Can i receive international remittances using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "User might be unable to receive international remittances in the following cases:\n•\tThe reference number is invalid.\n•\tThe CNIC date of issuance is incorrect.\n•\tThe CNIC date of expiry is incorrect.\n•\tThe receiver’s date of birth is incorrect.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "Why am I unable to receive international remittances using my easypaisa mobile account?",
+        "id": "cc08762d181243c7971af0d2eb30ac0e",
+        "sort": "126",
+        "urduAnswer": "User might be unable to receive international remittances in the following cases:\n•\tThe reference number is invalid.\n•\tThe CNIC date of issuance is incorrect.\n•\tThe CNIC date of expiry is incorrect.\n•\tThe receiver’s date of birth is incorrect.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "Why am I unable to receive international remittances using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘International Remittances’ from the main screen.\n•\tEnter the Reference number. \n•\tEnter the CNIC date of issuance and date of expiry.\n•\tEnter receiver’s date of birth and click Submit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can i receive international remittances using my easypaisa mobile account?",
+        "id": "9e2507ecf2ba456fa946d4a364e63f41",
+        "sort": "126",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘International Remittances’ from the main screen.\n•\tEnter the Reference number. \n•\tEnter the CNIC date of issuance and date of expiry.\n•\tEnter receiver’s date of birth and click Submit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i receive international remittances using my easypaisa mobile account?"
+      },
+      {
+        "englishAnswer": "•\tLog in to your account.\n•\tSelect ‘International Remittances’ from the main screen.\n•\tEnter the Reference number. \n•\tEnter the CNIC date of issuance and date of expiry.\n•\tEnter receiver’s date of birth and click Submit.\n",
+        "englishImgUrl": "",
+        "englishQuestion": "How can I easyload using my easypaisa mobile account?",
+        "id": "9e2507ecf2ba456fa946d4a364e63f41",
+        "sort": "126",
+        "urduAnswer": "•\tLog in to your account.\n•\tSelect ‘International Remittances’ from the main screen.\n•\tEnter the Reference number. \n•\tEnter the CNIC date of issuance and date of expiry.\n•\tEnter receiver’s date of birth and click Submit.\n",
+        "urduImgUrl": "",
+        "urduQuestion": "How can i receive international remittances using my easypaisa mobile account?"
+      }
+    ]
+  },
+  "msgCd": "CMM00000",
+  "msgInfo": ""
+}
